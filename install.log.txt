@@ -1,0 +1,953 @@
+2025-07-29 15:31:52(703): Installer start
+2025-07-29 15:31:55(839): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-07-29 15:31:55(840): GetTheLastVersionNumberAvailable -> 10.5.3.11
+2025-07-29 15:31:55(841): GetInstalledVersion : detected -> 10.5.3.11
+2025-07-29 16:38:41(944): Installer start
+2025-07-29 16:38:42(825): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-07-29 16:38:42(826): GetTheLastVersionNumberAvailable -> 10.5.3.11
+2025-07-29 16:38:42(826): GetInstalledVersion : detected -> 10.5.3.11
+2025-07-29 16:40:06(910): Installer start
+2025-07-29 16:40:08(386): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-07-29 16:40:08(387): GetTheLastVersionNumberAvailable -> 10.5.3.11
+2025-07-29 16:40:08(388): GetInstalledVersion : detected -> 10.5.3.11
+2025-07-29 16:42:55(187): Installer start
+2025-07-29 16:42:55(940): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-07-29 16:42:55(940): GetTheLastVersionNumberAvailable -> 10.5.3.11
+2025-07-29 16:42:55(941): GetInstalledVersion : detected -> 10.5.3.11
+2025-07-29 21:27:16(305): Installer start
+2025-07-29 21:27:17(119): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-07-29 21:27:17(120): GetTheLastVersionNumberAvailable -> 10.5.3.11
+2025-07-29 21:27:17(120): GetInstalledVersion : detected -> 10.5.3.11
+2025-07-29 22:31:15(92): Installer start
+2025-07-29 22:31:16(31): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-07-29 22:31:16(32): GetTheLastVersionNumberAvailable -> 10.5.3.11
+2025-07-29 22:31:16(33): GetInstalledVersion : detected -> 10.5.3.11
+2025-08-21 18:57:58(695): Installer start
+2025-08-21 18:57:59(513): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-08-21 18:57:59(513): GetTheLastVersionNumberAvailable -> 10.5.3.11
+2025-08-21 18:57:59(514): GetInstalledVersion : detected -> 10.5.3.11
+2025-10-07 16:43:23(914): Installer start
+2025-10-07 16:43:24(981): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-10-07 16:43:24(981): GetTheLastVersionNumberAvailable -> 10.5.3.12
+2025-10-07 16:43:24(982): GetInstalledVersion : detected -> 10.5.3.11
+2025-10-07 16:43:29(946): Installer start
+2025-10-07 16:43:30(797): ManualUpgradeFromCommandLine START from args -> 10.5.3.12
+2025-10-07 16:43:30(835): No args, Updater start auto install last version
+2025-10-07 16:43:30(837): Check BETA option in C:\Users\Administrator\AppData\Local\MobiFlight\MFConnector.exe_Url_qiien4ibup5joqcebhyjtan4aztrywol\10.5.3.11\user.config
+2025-10-07 16:43:30(840): BETA enable
+2025-10-07 16:43:30(840): GetInstalledVersion : detected -> 10.5.3.11
+2025-10-07 16:43:30(840): GetTheLastVersionNumberAvailable -> 10.5.3.12
+2025-10-07 16:43:30(842): CheckIfFileIsHere : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MobiFlightConnector-10.5.3.12.zip -> Does not exist
+2025-10-07 16:43:30(842): Downloading D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MobiFlightConnector-10.5.3.12.zip
+2025-10-07 17:19:35(810): Download finished.
+2025-10-07 17:19:35(838): CheckIfFileIsHere : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MobiFlightConnector-10.5.3.12.zip -> Checksum missmatch
+2025-10-07 17:19:35(838): DOWNLOAD is incorrect, installation aborted
+2025-10-08 08:29:08(834): Installer start
+2025-10-08 08:29:10(5): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-10-08 08:29:10(5): GetTheLastVersionNumberAvailable -> 10.5.3.12
+2025-10-08 08:29:10(6): GetInstalledVersion : detected -> 10.5.3.11
+2025-10-08 21:47:34(850): Installer start
+2025-10-08 21:47:36(213): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-10-08 21:47:36(213): GetTheLastVersionNumberAvailable -> 10.5.3.12
+2025-10-08 21:47:36(213): GetInstalledVersion : detected -> 10.5.3.11
+2025-10-08 22:17:04(215): Installer start
+2025-10-08 22:17:05(749): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-10-08 22:17:05(750): GetTheLastVersionNumberAvailable -> 10.5.3.12
+2025-10-08 22:17:05(750): GetInstalledVersion : detected -> 10.5.3.11
+2025-10-26 08:06:37(998): Installer start
+2025-10-26 08:06:38(802): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-10-26 08:06:38(803): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-10-26 08:06:38(803): GetInstalledVersion : detected -> 10.5.3.11
+2025-10-26 08:07:12(600): Installer start
+2025-10-26 08:07:13(340): ManualUpgradeFromCommandLine START from args -> 10.5.3.14
+2025-10-26 08:07:13(368): No args, Updater start auto install last version
+2025-10-26 08:07:13(370): Check BETA option in C:\Users\Administrator\AppData\Local\MobiFlight\MFConnector.exe_Url_qiien4ibup5joqcebhyjtan4aztrywol\10.5.3.11\user.config
+2025-10-26 08:07:13(371): BETA enable
+2025-10-26 08:07:13(372): GetInstalledVersion : detected -> 10.5.3.11
+2025-10-26 08:07:13(372): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-10-26 08:07:13(373): CheckIfFileIsHere : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MobiFlightConnector-10.5.3.14.zip -> Does not exist
+2025-10-26 08:07:13(373): Downloading D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MobiFlightConnector-10.5.3.14.zip
+2025-10-26 08:07:44(253): Installer start
+2025-10-26 08:07:44(994): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-10-26 08:07:44(995): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-10-26 08:07:44(995): GetInstalledVersion : detected -> 10.5.3.11
+2025-10-26 08:11:28(838): Installer start
+2025-10-26 08:11:30(170): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-10-26 08:11:30(170): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-10-26 08:11:30(171): GetInstalledVersion : detected -> 10.5.3.11
+2025-10-26 08:11:32(288): Installer start
+2025-10-26 08:11:33(596): ManualUpgradeFromCommandLine START from args -> 10.5.3.14
+2025-10-26 08:11:33(632): No args, Updater start auto install last version
+2025-10-26 08:11:33(633): Check BETA option in C:\Users\Administrator\AppData\Local\MobiFlight\MFConnector.exe_Url_qiien4ibup5joqcebhyjtan4aztrywol\10.5.3.11\user.config
+2025-10-26 08:11:33(635): BETA enable
+2025-10-26 08:11:33(635): GetInstalledVersion : detected -> 10.5.3.11
+2025-10-26 08:11:33(635): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-10-26 08:11:33(646): CheckIfFileIsHere : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MobiFlightConnector-10.5.3.14.zip -> Checksum missmatch
+2025-10-26 08:11:33(646): Downloading D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MobiFlightConnector-10.5.3.14.zip
+2025-10-26 08:11:36(146): Download finished.
+2025-10-26 08:11:36(173): CheckIfFileIsHere : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MobiFlightConnector-10.5.3.14.zip -> Is already downloaded, checksum are equals
+2025-10-26 08:11:36(173): DOWNLOAD is OK.
+2025-10-26 08:11:36(184): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\ApplicationInsights.config
+2025-10-26 08:11:36(198): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\ar-LY/MFConnector.resources.dll
+2025-10-26 08:11:36(198): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\ArcazeHid.dll
+2025-10-26 08:11:36(199): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Arduino/hardware/tools/avr/bin/avrdude.exe
+2025-10-26 08:11:36(204): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Arduino/hardware/tools/avr/bin/libusb0.dll
+2025-10-26 08:11:36(204): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Arduino/hardware/tools/avr/etc/avrdude.conf
+2025-10-26 08:11:36(206): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Boards/arduino_mega.board.json
+2025-10-26 08:11:36(206): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Boards/arduino_micro.board.json
+2025-10-26 08:11:36(206): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Boards/arduino_nano.board.json
+2025-10-26 08:11:36(207): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Boards/arduino_uno.board.json
+2025-10-26 08:11:36(207): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Boards/board-logo.png
+2025-10-26 08:11:36(207): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Boards/config/prototyping-board.mega.mfmc
+2025-10-26 08:11:36(208): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Boards/config/prototyping-board.mega.multiplexer.mfmc
+2025-10-26 08:11:36(208): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Boards/mfboard.schema.json
+2025-10-26 08:11:36(208): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Boards/mobiflight_mega.png
+2025-10-26 08:11:36(209): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Boards/mobiflight_micro.png
+2025-10-26 08:11:36(209): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Boards/mobiflight_nano.png
+2025-10-26 08:11:36(209): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Boards/mobiflight_uno.png
+2025-10-26 08:11:36(210): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Boards/raspberrypi_pico.board.json
+2025-10-26 08:11:36(210): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Boards/README.md
+2025-10-26 08:11:36(210): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\CommandMessenger.dll
+2025-10-26 08:11:36(211): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\CommandMessenger.pdb
+2025-10-26 08:11:36(211): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\CommandMessenger.Transport.Serial.dll
+2025-10-26 08:11:36(212): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\CommandMessenger.Transport.Serial.pdb
+2025-10-26 08:11:36(212): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/board-logo.png
+2025-10-26 08:11:36(212): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech.adf.board.json
+2025-10-26 08:11:36(212): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech.atc.board.json
+2025-10-26 08:11:36(214): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech.comm.board.json
+2025-10-26 08:11:36(214): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech.efis.board.json
+2025-10-26 08:11:36(214): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech.fcu.board.json
+2025-10-26 08:11:36(214): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech.landinggear.board.json
+2025-10-26 08:11:36(215): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech.mcp.board.json
+2025-10-26 08:11:36(215): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech.nav.board.json
+2025-10-26 08:11:36(215): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech_adf_nano.png
+2025-10-26 08:11:36(216): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech_atc_nano.png
+2025-10-26 08:11:36(216): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech_comm_nano.png
+2025-10-26 08:11:36(216): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech_efis_nano.png
+2025-10-26 08:11:36(217): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech_fcu_mega.png
+2025-10-26 08:11:36(217): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech_landinggear_nano.png
+2025-10-26 08:11:36(217): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech_mcp_mega.png
+2025-10-26 08:11:36(217): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/boards/coreflighttech_nav_nano.png
+2025-10-26 08:11:36(218): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/config/coreflighttech_adf_fo_nano.mfmc
+2025-10-26 08:11:36(218): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/config/coreflighttech_adf_nano.mfmc
+2025-10-26 08:11:36(218): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/config/coreflighttech_atc_nano.mfmc
+2025-10-26 08:11:36(219): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/config/coreflighttech_comm_fo_nano.mfmc
+2025-10-26 08:11:36(231): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/config/coreflighttech_comm_nano.mfmc
+2025-10-26 08:11:36(232): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/config/coreflighttech_efis_fo_nano.mfmc
+2025-10-26 08:11:36(232): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/config/coreflighttech_efis_nano.mfmc
+2025-10-26 08:11:36(232): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/config/coreflighttech_fcu_mega.mfmc
+2025-10-26 08:11:36(233): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/config/coreflighttech_landinggear_nano.mfmc
+2025-10-26 08:11:36(233): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/config/coreflighttech_mcp_mega.mfmc
+2025-10-26 08:11:36(235): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/config/coreflighttech_nav_fo_nano.mfmc
+2025-10-26 08:11:36(235): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/config/coreflighttech_nav_nano.mfmc
+2025-10-26 08:11:36(235): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/firmware/coreflighttech_adf_nano_1_0_0.hex
+2025-10-26 08:11:36(236): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/firmware/coreflighttech_atc_nano_1_0_0.hex
+2025-10-26 08:11:36(236): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/firmware/coreflighttech_comm_nano_1_0_0.hex
+2025-10-26 08:11:36(243): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/firmware/coreflighttech_efis_nano_1_0_0.hex
+2025-10-26 08:11:36(243): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/firmware/coreflighttech_fcu_mega_9_0_0.hex
+2025-10-26 08:11:36(244): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/firmware/coreflighttech_landinggear_nano_1_0_0.hex
+2025-10-26 08:11:36(245): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/firmware/coreflighttech_mcp_mega_1_0_0.hex
+2025-10-26 08:11:36(245): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/firmware/coreflighttech_nav_nano_1_0_0.hex
+2025-10-26 08:11:36(246): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/firmware/reset.arduino_mega_1_0_2.hex
+2025-10-26 08:11:36(246): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/firmware/reset.arduino_uno_1_0_2.hex
+2025-10-26 08:11:36(247): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/logo.png
+2025-10-26 08:11:36(247): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/msfs2020/generic/MSFS2020_LandingGearLever_v1.mcc
+2025-10-26 08:11:36(249): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/msfs2020/pmdg737/ADF/MSFS2020_PMDG737_CPT_ADF_RADIO_v3.mcc
+2025-10-26 08:11:36(249): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/msfs2020/pmdg737/ATC/MSFS2020_PMDG737_CPT_ATC_RADIO_v7.2.mcc
+2025-10-26 08:11:36(249): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/msfs2020/pmdg737/COMM/MSFS2020_PMDG737_CPT_COMM_RADIO_v3.mcc
+2025-10-26 08:11:36(250): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/msfs2020/pmdg737/COMM/MSFS2020_PMDG737_FO_COMM_RADIO_v4.mcc
+2025-10-26 08:11:36(250): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/msfs2020/pmdg737/EFIS/MSFS2020_PMDG737_CPT_EFIS_v3.mcc
+2025-10-26 08:11:36(250): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/msfs2020/pmdg737/EFIS/MSFS2020_PMDG737_FO_EFIS_v5.mcc
+2025-10-26 08:11:36(250): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/msfs2020/pmdg737/Landing Gear Lever/MSFS2020_PMDG737_LandingGearLever_v2.mcc
+2025-10-26 08:11:36(251): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/msfs2020/pmdg737/NAV/MSFS2020_PMDG737_CPT_NAV_RADIO_v4.mcc
+2025-10-26 08:11:36(251): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/msfs2020/pmdg737/NAV/MSFS2020_PMDG737_FO_NAV_RADIO_v4.mcc
+2025-10-26 08:11:36(251): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/p3d/pmdg737/ADF/P3D_PMDG737_CPT_ADF_RADIO_v1.mcc
+2025-10-26 08:11:36(252): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/p3d/pmdg737/ADF/P3D_PMDG737_FO_ADF_RADIO_v1.mcc
+2025-10-26 08:11:36(252): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/p3d/pmdg737/COMM/P3D_PMDG737_CPT_COMM_RADIO_v1.mcc
+2025-10-26 08:11:36(252): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/p3d/pmdg737/COMM/P3D_PMDG737_FO_COMM_RADIO_v1.mcc
+2025-10-26 08:11:36(253): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/p3d/pmdg737/EFIS/P3D_PMDG737-800_CPT_EFIS_v1.mcc
+2025-10-26 08:11:36(253): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/p3d/pmdg737/EFIS/P3D_PMDG737-800_FO_EFIS_v1.mcc
+2025-10-26 08:11:36(253): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/p3d/pmdg737/NAV/P3D_PMDG737_CPT_NAV_RADIO_v1.mcc
+2025-10-26 08:11:36(253): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/p3d/pmdg737/NAV/P3D_PMDG737_FO_NAV_RADIO_v1.mcc
+2025-10-26 08:11:36(254): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/xplane/zibo737/X-Plane11/ADF/XP11_ZIBO737_CPT_ADF_RADIO_v2.mcc
+2025-10-26 08:11:36(254): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/xplane/zibo737/X-Plane11/ADF/XP11_ZIBO737_FO_ADF_RADIO_v1.mcc
+2025-10-26 08:11:36(255): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/xplane/zibo737/X-Plane11/ATC/X-P11_Zibo737_ATC_v4.mcc
+2025-10-26 08:11:36(255): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/xplane/zibo737/X-Plane11/COMM/XP11_ZIBO737_CPT_COMM_RADIO_v3.mcc
+2025-10-26 08:11:36(255): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/xplane/zibo737/X-Plane11/COMM/XP11_ZIBO737_FO_COMM_RADIO_v1.mcc
+2025-10-26 08:11:36(256): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/xplane/zibo737/X-Plane11/EFIS/XP11_ZIBO737_EFIS_CPT_v2.mcc
+2025-10-26 08:11:36(256): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/xplane/zibo737/X-Plane11/EFIS/XP11_ZIBO737_EFIS_FO_v1.mcc
+2025-10-26 08:11:36(256): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/xplane/zibo737/X-Plane11/LandingGearLever/XP11_ZIBO737_LandingGearLever_v2.mcc
+2025-10-26 08:11:36(257): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/xplane/zibo737/X-Plane11/MCP/XPlane11_Zibo737_MCP_v5.mcc
+2025-10-26 08:11:36(257): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/xplane/zibo737/X-Plane11/NAV/XP11_ZIBO737_CPT_NAV_RADIO_v2.mcc
+2025-10-26 08:11:36(257): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/xplane/zibo737/X-Plane11/NAV/XP11_ZIBO737_FO_NAV_RADIO_v1.mcc
+2025-10-26 08:11:36(257): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/CoreFlightTech/profile/xplane/zibo737/X-Plane12/ADF/XP12_Zibo737_CPT_ADF_RADIO_v3.mcc
+2025-10-26 08:11:36(258): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/Elral_Tuomas_GNC255/boards/board-logo.png
+2025-10-26 08:11:36(258): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/Elral_Tuomas_GNC255/boards/gnc255_raspberrypico.png
+2025-10-26 08:11:36(258): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/Elral_Tuomas_GNC255/boards/mobiflight_GNC255_pico.board.json
+2025-10-26 08:11:36(259): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/Elral_Tuomas_GNC255/config/MF255-0.9.1.mfmc
+2025-10-26 08:11:36(259): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/Elral_Tuomas_GNC255/devices/mobiflight.gnc255.device.json
+2025-10-26 08:11:36(259): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/Elral_Tuomas_GNC255/firmware/gnc255_raspberrypico_0_9_1.uf2
+2025-10-26 08:11:36(260): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/Elral_Tuomas_GNC255/firmware/reset.arduino_mega_1_0_2.hex
+2025-10-26 08:11:36(260): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/Elral_Tuomas_GNC255/firmware/reset.raspberry_pico_flash_nuke.uf2
+2025-10-26 08:11:36(261): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/Elral_Tuomas_GNC255/profile/msfs2020/gnc255-msfs2020-1.2.mcc
+2025-10-26 08:11:36(261): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/Elral_Tuomas_GNC255/profile/msfs2020/S-5.2_GENERIC_GNC255-V12_DEV_COM1-2NAV1-2ADFQNHXPDR.mcc
+2025-10-26 08:11:36(262): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/Elral_Tuomas_GNC255/profile/msfs2020/X-1.6_FENIX_A320_-_GNC255-V5_VHF1-2-3_QNH_XPDR.mcc
+2025-10-26 08:11:36(262): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/Elral_Tuomas_GNC255/profile/msfs2020/X-5.2_COMANCHE_250_-_GNC255-V3_COM1-2NAV1-2ADFQNHXPDR.mcc
+2025-10-26 08:11:36(262): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/boards/board-logo.png
+2025-10-26 08:11:36(263): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/boards/kav_mega.board.json
+2025-10-26 08:11:36(263): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/boards/kav_pico.board.json
+2025-10-26 08:11:36(263): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/config/KavSim Glareshield Board Config v1-1-0.mfmc
+2025-10-26 08:11:36(263): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/config/KavSim Overhead Board Config v1-1-0.mfmc
+2025-10-26 08:11:36(264): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/config/KavSim Pedestal Board Config v1-1-0.mfmc
+2025-10-26 08:11:36(264): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/devices/kav_battery.device.json
+2025-10-26 08:11:36(264): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/devices/kav_efis.device.json
+2025-10-26 08:11:36(264): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/devices/kav_fcu.device.json
+2025-10-26 08:11:36(265): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/devices/kav_rad_tcas.device.json
+2025-10-26 08:11:36(265): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/devices/kav_rudder.device.json
+2025-10-26 08:11:36(266): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/firmware/kav_mega_2_6_1.hex
+2025-10-26 08:11:36(266): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/firmware/kav_raspberrypico_2_6_1.uf2
+2025-10-26 08:11:36(293): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/firmware/reset.arduino_mega_1_0_2.hex
+2025-10-26 08:11:36(293): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/firmware/reset.raspberry_pico_flash_nuke.uf2
+2025-10-26 08:11:36(294): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/logo.png
+2025-10-26 08:11:36(294): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/FBWA320 Battery new.mcc
+2025-10-26 08:11:36(295): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/Fenix A320/FENIX - KAV FIRMWARE V2-0-0-378 (QUARTZ).mcc
+2025-10-26 08:11:36(295): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/Fenix A320/FENIX - KAV FIRMWARE V2-0-0-392 (FULL COCKPIT - NO QUARTZ).mcc
+2025-10-26 08:11:36(295): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/Fenix A320/FENIX - KAV FIRMWARE V2-0-0-392 (NO QUARTZ).mcc
+2025-10-26 08:11:36(295): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/Fenix A320/README.md
+2025-10-26 08:11:36(296): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/FlyByWire A320/KavSim FBWA320 All-In-One Config V2.mcc
+2025-10-26 08:11:36(296): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/FlyByWire A320/KavSim FBWA320 Glareshield Config V2.mcc
+2025-10-26 08:11:36(296): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/FlyByWire A320/KavSim FBWA320 Overhead Config V2.mcc
+2025-10-26 08:11:36(297): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/FlyByWire A320/KavSim FBWA320 Pedestal Config V2.mcc
+2025-10-26 08:11:36(297): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/Headwind A330/KavSim HWA320 All-In-One Config.mcc
+2025-10-26 08:11:36(304): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/Headwind A330/KavSim HWA320 Glareshield Config.mcc
+2025-10-26 08:11:36(304): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/Headwind A330/KavSim HWA320 Overhead Config.mcc
+2025-10-26 08:11:36(305): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/Headwind A330/KavSim HWA320 Pedestal Config.mcc
+2025-10-26 08:11:36(305): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/iniBuilds A310/KavSim iniA310 All-In-One Config.mcc
+2025-10-26 08:11:36(305): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/iniBuilds A310/KavSim iniA310 Glareshield Config.mcc
+2025-10-26 08:11:36(306): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/iniBuilds A310/KavSim iniA310 Overhead Config.mcc
+2025-10-26 08:11:36(306): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/iniBuilds A310/KavSim iniA310 Pedestal Config.mcc
+2025-10-26 08:11:36(306): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/Rudder String support FBWA320.mcc
+2025-10-26 08:11:36(306): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/z_development/FBWA320 EFIS new.mcc
+2025-10-26 08:11:36(307): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/msfs2020/z_development/FBWA320 FCU new.mcc
+2025-10-26 08:11:36(307): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/p3d/KavSim JeeHellA320 All-In-One Config V2.mcc
+2025-10-26 08:11:36(307): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/p3d/KavSim JeeHellA320 Glareshield Config V1.mcc
+2025-10-26 08:11:36(308): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/README.md
+2025-10-26 08:11:36(308): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/xplane12/FlightFactor A320/KavSim FFA320 All-In-One Config.mcc
+2025-10-26 08:11:36(309): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/xplane12/FlightFactor A320/Modified FFA320_Connector.zip
+2025-10-26 08:11:36(311): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/xplane12/JD-A330/KavSim JD-A330 All-In-One Config.mcc
+2025-10-26 08:11:36(311): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/xplane12/Toliss/KavSim TolissA3x All-In-One Config.mcc
+2025-10-26 08:11:36(312): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/xplane12/Toliss/KavSim TolissA3x Glareshield Config.mcc
+2025-10-26 08:11:36(312): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/xplane12/Toliss/KavSim TolissA3x Overhead Config.mcc
+2025-10-26 08:11:36(312): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/kavSimulations/profiles/xplane12/Toliss/KavSim TolissA3x Pedestal Config.mcc
+2025-10-26 08:11:36(312): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MadMonkey/boards/mini_overhead_panel_raspberry_pico.board.json
+2025-10-26 08:11:36(313): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MadMonkey/config/Mini OverheadSMD.mfmc
+2025-10-26 08:11:36(313): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MadMonkey/firmware/mini_overhead_panel_raspberrypico_1_0_0.uf2
+2025-10-26 08:11:36(314): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MadMonkey/firmware/reset.raspberry_pico_flash_nuke.uf2
+2025-10-26 08:11:36(314): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MadMonkey/logo.png
+2025-10-26 08:11:36(314): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MadMonkey/profile/msfs2020/Mini Overhead SMD - FBW.mcc
+2025-10-26 08:11:36(315): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MadMonkey/profile/msfs2020/Mini Overhead SMD - Fenix.mcc
+2025-10-26 08:11:36(315): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MadMonkey/profile/msfs2020/Mini Overhead SMD - Toliss.mcc
+2025-10-26 08:11:36(315): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/miniCOCKPIT/boards/board-logo.png
+2025-10-26 08:11:36(316): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/miniCOCKPIT/boards/miniCOCKPIT_miniFCU_mega.board.json
+2025-10-26 08:11:36(316): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/miniCOCKPIT/config/miniCOCKPIT_miniFCU_mega.mfmc
+2025-10-26 08:11:36(316): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/miniCOCKPIT/devices/miniCOCKPIT_miniEFIS.device.json
+2025-10-26 08:11:36(316): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/miniCOCKPIT/devices/miniCOCKPIT_miniFCU_mega.device.json
+2025-10-26 08:11:36(316): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/miniCOCKPIT/firmware/miniCOCKPIT_miniFCU_mega_1_0_1.hex
+2025-10-26 08:11:36(317): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/miniCOCKPIT/firmware/reset.miniFCU_20241117.ino.hex
+2025-10-26 08:11:36(318): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/miniCOCKPIT/logo.png
+2025-10-26 08:11:36(319): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/miniCOCKPIT/profiles/msfs2020/FBW-a320.mcc
+2025-10-26 08:11:36(319): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MobiFlight/boards/board-logo.png
+2025-10-26 08:11:36(319): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MobiFlight/boards/mobiflight_genericI2C_mega.board.json
+2025-10-26 08:11:36(319): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MobiFlight/boards/mobiflight_genericI2C_raspberry_pico.board.json
+2025-10-26 08:11:36(321): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MobiFlight/boards/mobiflight_GNC255_mega.board.json
+2025-10-26 08:11:36(321): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MobiFlight/boards/mobiflight_GNC255_pico.board.json
+2025-10-26 08:11:36(321): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MobiFlight/devices/mobiflight.genericI2C.device.json
+2025-10-26 08:11:36(321): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MobiFlight/devices/mobiflight.gnc255.device.json
+2025-10-26 08:11:36(322): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MobiFlight/firmware/mobiflight_genericI2C_mega_2_5_0.hex
+2025-10-26 08:11:36(322): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MobiFlight/firmware/mobiflight_genericI2C_raspberrypico_2_5_0.uf2
+2025-10-26 08:11:36(327): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MobiFlight/firmware/mobiflight_gnc255_mega_2_5_0.hex
+2025-10-26 08:11:36(327): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MobiFlight/firmware/mobiflight_gnc255_raspberrypico_2_5_0.uf2
+2025-10-26 08:11:36(328): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MobiFlight/firmware/reset.arduino_mega_1_0_2.hex
+2025-10-26 08:11:36(329): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Community/MobiFlight/firmware/reset.raspberry_pico_flash_nuke.uf2
+2025-10-26 08:11:36(329): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\de-DE/MFConnector.resources.dll
+2025-10-26 08:11:36(329): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Device.Net.dll
+2025-10-26 08:11:36(331): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Device.Net.xml
+2025-10-26 08:11:36(331): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Devices/mfdevice.schema.json
+2025-10-26 08:11:36(331): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\de/MFConnector.resources.dll
+2025-10-26 08:11:36(333): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\examples/example-default-plane-v6.1.mcc
+2025-10-26 08:11:36(359): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\examples/example-jeehell-datapipe.mcc
+2025-10-26 08:11:36(360): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\examples/example-tutorial-7-segment.mcc
+2025-10-26 08:11:36(360): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\examples/Homecockpit_C172.mcc
+2025-10-26 08:11:36(360): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\examples/mobiflight-in-action-episode-1.mcc
+2025-10-26 08:11:36(360): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\examples/tutorial-episode2.mcc
+2025-10-26 08:11:36(361): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\firmware/mobiflight_mega_2_5_1.hex
+2025-10-26 08:11:36(373): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\firmware/mobiflight_micro_2_5_1.hex
+2025-10-26 08:11:36(373): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\firmware/mobiflight_nano_2_5_1.hex
+2025-10-26 08:11:36(374): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\firmware/mobiflight_raspberrypico_2_5_1.uf2
+2025-10-26 08:11:36(375): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\firmware/mobiflight_uno_2_5_1.hex
+2025-10-26 08:11:36(376): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\firmware/reset.arduino_mega_1_0_2.hex
+2025-10-26 08:11:36(376): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\firmware/reset.arduino_promicro_1_0_2.hex
+2025-10-26 08:11:36(376): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\firmware/reset.arduino_uno_1_0_2.hex
+2025-10-26 08:11:36(377): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\firmware/reset.raspberry_pico_flash_nuke.uf2
+2025-10-26 08:11:36(377): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\fr-DJ/MFConnector.resources.dll
+2025-10-26 08:11:36(377): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\frontend/dist/assets/browser-ponyfill-CSV_xZR0.js
+2025-10-26 08:11:36(378): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\frontend/dist/assets/index-Q1PNvcx_.js
+2025-10-26 08:11:36(380): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\frontend/dist/assets/index-q2b4wJg2.css
+2025-10-26 08:11:36(381): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\frontend/dist/assets/mobiflight-logo-border-DSJoqCyo.png
+2025-10-26 08:11:36(381): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\frontend/dist/index.html
+2025-10-26 08:11:36(382): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\frontend/dist/locales/de/translation.json
+2025-10-26 08:11:36(382): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\frontend/dist/locales/en/translation.json
+2025-10-26 08:11:36(382): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\frontend/dist/locales/es/translation.json
+2025-10-26 08:11:36(384): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\frontend/dist/vite.svg
+2025-10-26 08:11:36(384): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\fsuipcClient.dll
+2025-10-26 08:11:36(386): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\fsuipcClient.xml
+2025-10-26 08:11:36(387): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\GraphQL.Client.Abstractions.dll
+2025-10-26 08:11:36(387): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\GraphQL.Client.Abstractions.Websocket.dll
+2025-10-26 08:11:36(388): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\GraphQL.Client.Abstractions.Websocket.xml
+2025-10-26 08:11:36(388): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\GraphQL.Client.Abstractions.xml
+2025-10-26 08:11:36(405): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\GraphQL.Client.dll
+2025-10-26 08:11:36(406): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\GraphQL.Client.Serializer.Newtonsoft.dll
+2025-10-26 08:11:36(406): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\GraphQL.Client.Serializer.Newtonsoft.xml
+2025-10-26 08:11:36(406): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\GraphQL.Client.xml
+2025-10-26 08:11:36(407): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\GraphQL.Primitives.dll
+2025-10-26 08:11:36(407): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\GraphQL.Primitives.xml
+2025-10-26 08:11:36(407): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Hid.Net.dll
+2025-10-26 08:11:36(408): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Hid.Net.xml
+2025-10-26 08:11:36(408): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\HidSharp.dll
+2025-10-26 08:11:36(409): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\HidSharp.pdb
+2025-10-26 08:11:36(414): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\HidSharp.xml
+2025-10-26 08:11:36(414): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/honeycomb/honeycomb_alpha.joystick.json
+2025-10-26 08:11:36(414): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/honeycomb/honeycomb_bravo.joystick.json
+2025-10-26 08:11:36(416): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/mfjoystick.schema.json
+2025-10-26 08:11:36(416): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/octavi/octavi.joystick.json
+2025-10-26 08:11:36(416): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/saitek/saitek_aviator_stick.joystick.json
+2025-10-26 08:11:36(459): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/thrustmaster/t.a320_copilot.joystick.json
+2025-10-26 08:11:36(460): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/thrustmaster/t.a320_pilot.joystick.json
+2025-10-26 08:11:36(472): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/s_tecs_modern_throttle_max.joystick.json
+2025-10-26 08:11:36(473): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/s_tecs_modern_throttle_max_stem.joystick.json
+2025-10-26 08:11:36(473): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/s_tecs_modern_throttle_max_stem_fsm_ga.joystick.json
+2025-10-26 08:11:36(474): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/s_tecs_modern_throttle_mini.joystick.json
+2025-10-26 08:11:36(485): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/s_tecs_modern_throttle_mini_plus.joystick.json
+2025-10-26 08:11:36(485): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/s_tecs_modern_throttle_standard.joystick.json
+2025-10-26 08:11:36(489): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/s_tecs_modern_throttle_standard_stem.joystick.json
+2025-10-26 08:11:36(490): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_f14.joystick.json
+2025-10-26 08:11:36(490): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_kg12.joystick.json
+2025-10-26 08:11:36(491): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_l.joystick.json
+2025-10-26 08:11:36(491): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_l_sem.joystick.json
+2025-10-26 08:11:36(491): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_ot_l.joystick.json
+2025-10-26 08:11:36(492): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_ot_l_sem.joystick.json
+2025-10-26 08:11:36(492): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_ot_r.joystick.json
+2025-10-26 08:11:36(495): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_ot_r_sem.joystick.json
+2025-10-26 08:11:36(495): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_r.joystick.json
+2025-10-26 08:11:36(507): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_r_fsm_ga.joystick.json
+2025-10-26 08:11:36(507): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_r_sem.joystick.json
+2025-10-26 08:11:36(507): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_r_sem_fsm_ga.joystick.json
+2025-10-26 08:11:36(511): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_r_sem_thq.joystick.json
+2025-10-26 08:11:36(512): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_r_sem_thqx2.joystick.json
+2025-10-26 08:11:36(522): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_r_thq.joystick.json
+2025-10-26 08:11:36(523): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_evo_r_thqx2.joystick.json
+2025-10-26 08:11:36(523): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_f14.joystick.json
+2025-10-26 08:11:36(528): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_kg12.joystick.json
+2025-10-26 08:11:36(533): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_l.joystick.json
+2025-10-26 08:11:36(533): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_l_sem.joystick.json
+2025-10-26 08:11:36(535): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_ot_l.joystick.json
+2025-10-26 08:11:36(545): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_ot_l_sem.joystick.json
+2025-10-26 08:11:36(552): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_ot_r.joystick.json
+2025-10-26 08:11:36(556): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_ot_r_sem.joystick.json
+2025-10-26 08:11:36(556): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_r.joystick.json
+2025-10-26 08:11:36(556): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_r_fsm_ga.joystick.json
+2025-10-26 08:11:36(565): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_r_sem.joystick.json
+2025-10-26 08:11:36(566): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_r_sem_fsm_ga.joystick.json
+2025-10-26 08:11:36(566): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_r_sem_thq.joystick.json
+2025-10-26 08:11:36(566): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_r_sem_thqx2.joystick.json
+2025-10-26 08:11:36(567): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_r_thq.joystick.json
+2025-10-26 08:11:36(567): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_gladiator_nxt_r_thqx2.joystick.json
+2025-10-26 08:11:36(567): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_nxt_fsm_ga.joystick.json
+2025-10-26 08:11:36(568): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_nxt_sem.joystick.json
+2025-10-26 08:11:36(568): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_nxt_sem_thq.joystick.json
+2025-10-26 08:11:36(568): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_nxt_sem_thqx2.joystick.json
+2025-10-26 08:11:36(569): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_nxt_sem_thqx2_fsm_ga.joystick.json
+2025-10-26 08:11:36(569): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_nxt_sem_thqx3.joystick.json
+2025-10-26 08:11:36(570): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_nxt_thq.joystick.json
+2025-10-26 08:11:36(570): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_nxt_thqx2_fsm_ga.joystick.json
+2025-10-26 08:11:36(570): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/vkbsim/vkbsim_nxt_thqx3_fsm_ga.joystick.json
+2025-10-26 08:11:36(571): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/wingflex/wingflex_fcucube.joystick.json
+2025-10-26 08:11:36(571): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_3mpdc_left.joystick.json
+2025-10-26 08:11:36(571): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_3mpdc_right.joystick.json
+2025-10-26 08:11:36(572): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_3npdc_left.joystick.json
+2025-10-26 08:11:36(572): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_3npdc_right.joystick.json
+2025-10-26 08:11:36(573): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_airbus_throttle_left.joystick.json
+2025-10-26 08:11:36(573): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_airbus_throttle_right.joystick.json
+2025-10-26 08:11:36(573): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_fcu.joystick.json
+2025-10-26 08:11:36(574): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_fcu_efisl.joystick.json
+2025-10-26 08:11:36(574): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_fcu_efisl_efisr.joystick.json
+2025-10-26 08:11:36(574): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_fcu_efisr.joystick.json
+2025-10-26 08:11:36(575): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_mcdu_captain.joystick.json
+2025-10-26 08:11:36(575): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_mcdu_co_pilot.joystick.json
+2025-10-26 08:11:36(575): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_mcdu_observer.joystick.json
+2025-10-26 08:11:36(576): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_pap3.joystick.json
+2025-10-26 08:11:36(576): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_pfp3n_captain.joystick.json
+2025-10-26 08:11:36(576): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_pfp3n_copilot.joystick.json
+2025-10-26 08:11:36(577): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_pfp3n_observer.joystick.json
+2025-10-26 08:11:36(577): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_pfp4_captain.joystick.json
+2025-10-26 08:11:36(578): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_pfp4_copilot.joystick.json
+2025-10-26 08:11:36(578): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_pfp4_observer.joystick.json
+2025-10-26 08:11:36(578): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_pfp7_captain.joystick.json
+2025-10-26 08:11:36(579): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_pfp7_copilot.joystick.json
+2025-10-26 08:11:36(579): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Joysticks/winwing/winwing_pfp7_observer.joystick.json
+2025-10-26 08:11:36(579): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MFConnector.exe
+2025-10-26 08:11:36(589): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MFConnector.exe.config
+2025-10-26 08:11:36(589): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Microsoft.AI.ServerTelemetryChannel.dll
+2025-10-26 08:11:36(590): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Microsoft.AI.ServerTelemetryChannel.pdb
+2025-10-26 08:11:36(591): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Microsoft.AI.ServerTelemetryChannel.xml
+2025-10-26 08:11:36(592): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Microsoft.ApplicationInsights.dll
+2025-10-26 08:11:36(593): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Microsoft.ApplicationInsights.pdb
+2025-10-26 08:11:36(598): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Microsoft.ApplicationInsights.xml
+2025-10-26 08:11:36(599): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Microsoft.FlightSimulator.SimConnect.dll
+2025-10-26 08:11:36(600): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Microsoft.Web.WebView2.Core.dll
+2025-10-26 08:11:36(602): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Microsoft.Web.WebView2.Core.xml
+2025-10-26 08:11:36(604): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Microsoft.Web.WebView2.WinForms.dll
+2025-10-26 08:11:36(604): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Microsoft.Web.WebView2.WinForms.xml
+2025-10-26 08:11:36(605): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Microsoft.Web.WebView2.Wpf.dll
+2025-10-26 08:11:36(606): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Microsoft.Web.WebView2.Wpf.xml
+2025-10-26 08:11:36(606): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Midi.dll
+2025-10-26 08:11:36(607): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Midi.pdb
+2025-10-26 08:11:36(607): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MidiBoards/akai/akai.mpkmini.mk3.midiboard.json
+2025-10-26 08:11:36(607): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MidiBoards/akai/apckey25.midiboard.json
+2025-10-26 08:11:36(608): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MidiBoards/akai/mpd218.midiboard.json
+2025-10-26 08:11:36(608): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MidiBoards/akai/mpkminiplay.midiboard.json
+2025-10-26 08:11:36(609): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MidiBoards/behringer/x_touch_mini.midiboard.json
+2025-10-26 08:11:36(644): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MidiBoards/BoardEditorConfigs/intechf44/Mobiflight-SessionProfile.json
+2025-10-26 08:11:36(644): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MidiBoards/BoardEditorConfigs/mpd218/mpd218mobi.mpd218
+2025-10-26 08:11:36(644): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MidiBoards/BoardEditorConfigs/nanokontrol2/nanoKontrol2Mobi.nktrl2_data
+2025-10-26 08:11:36(645): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MidiBoards/BoardEditorConfigs/xtouchmini/LayerA.bin
+2025-10-26 08:11:36(645): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MidiBoards/BoardEditorConfigs/xtouchmini/LayerB.bin
+2025-10-26 08:11:36(645): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MidiBoards/intech/intech_ef44.midiboard.json
+2025-10-26 08:11:36(645): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MidiBoards/korg/nanokontrol2.midiboard.json
+2025-10-26 08:11:36(646): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MidiBoards/mfmidiboard.schema.json
+2025-10-26 08:11:36(646): Current Installer version : 1.5.1.0
+2025-10-26 08:11:36(728): New Installer version : 1.5.1.0
+2025-10-26 08:11:36(728): Mobiflight-Installer no need to be upgrade, extracting file skipped
+2025-10-26 08:11:36(728): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MobiFlightWwFcu.dll
+2025-10-26 08:11:36(729): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MSFS2020-module/install-mobiflight-event-module-2024.cmd
+2025-10-26 08:11:36(744): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MSFS2020-module/install-mobiflight-event-module.cmd
+2025-10-26 08:11:36(755): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MSFS2020-module/mobiflight-event-module/ContentInfo/mobiflight-event-module/Thumbnail.jpg
+2025-10-26 08:11:36(755): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MSFS2020-module/mobiflight-event-module/layout.json
+2025-10-26 08:11:36(756): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MSFS2020-module/mobiflight-event-module/manifest.json
+2025-10-26 08:11:36(756): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MSFS2020-module/mobiflight-event-module/modules/events.user.txt.inactive
+2025-10-26 08:11:36(756): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MSFS2020-module/mobiflight-event-module/modules/MobiFlightWasmModule.wasm
+2025-10-26 08:11:36(761): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\MSFS2020-module/README.txt
+2025-10-26 08:11:36(761): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\NCalc.dll
+2025-10-26 08:11:36(762): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Newtonsoft.Json.dll
+2025-10-26 08:11:36(765): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Newtonsoft.Json.Schema.dll
+2025-10-26 08:11:36(766): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Newtonsoft.Json.Schema.xml
+2025-10-26 08:11:36(766): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Newtonsoft.Json.xml
+2025-10-26 08:11:36(767): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Presets/msfs2020_eventids.cip
+2025-10-26 08:11:36(768): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Presets/msfs2020_eventids_user.cip.inactive
+2025-10-26 08:11:36(768): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Presets/msfs2020_simvars.cip
+2025-10-26 08:11:36(769): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Presets/presets.aip
+2025-10-26 08:11:36(769): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Presets/presets_eventids.cip
+2025-10-26 08:11:36(770): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Presets/presets_eventids_pmdg_737.cip
+2025-10-26 08:11:36(770): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Presets/presets_eventids_pmdg_747.cip
+2025-10-26 08:11:36(771): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Presets/presets_eventids_pmdg_777.cip
+2025-10-26 08:11:36(771): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Presets/presets_inputs.aip
+2025-10-26 08:11:36(771): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Presets/presets_jeehell.cip
+2025-10-26 08:11:36(771): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\protobuf-net.Core.dll
+2025-10-26 08:11:36(773): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\protobuf-net.Core.xml
+2025-10-26 08:11:36(773): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\protobuf-net.dll
+2025-10-26 08:11:36(774): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\protobuf-net.xml
+2025-10-26 08:11:36(775): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\runtimes/win-x86/native/WebView2Loader.dll
+2025-10-26 08:11:36(775): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/ScriptMappings.json
+2025-10-26 08:11:36(776): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/aerosoft_crj_winwing_cdu.py
+2025-10-26 08:11:36(776): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/fbw_a32nx_winwing_cdu.py
+2025-10-26 08:11:36(776): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/fenix_winwing_cdu.py
+2025-10-26 08:11:36(777): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/flightfactor_75_76.py
+2025-10-26 08:11:36(806): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/flightfactor_777v2.py
+2025-10-26 08:11:36(806): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/Fonts/Default/MCDU/AirbusThales.dat
+2025-10-26 08:11:36(855): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/Fonts/Default/MCDU/Boeing.dat
+2025-10-26 08:11:36(855): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/Fonts/Default/MCDU/Collins.dat
+2025-10-26 08:11:36(856): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/Fonts/Default/PFP/AirbusThales.dat
+2025-10-26 08:11:36(856): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/Fonts/Default/PFP/Boeing.dat
+2025-10-26 08:11:36(857): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/Fonts/Default/PFP/Collins.dat
+2025-10-26 08:11:36(866): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/fslabs_winwing_cdu.py
+2025-10-26 08:11:36(883): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/headwind_a33_winwing_cdu.py
+2025-10-26 08:11:36(884): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/ifly_737_winwing_cdu.py
+2025-10-26 08:11:36(884): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/maddogx_winwing_cdu.py
+2025-10-26 08:11:36(884): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/pmdg_737_winwing_cdu.py
+2025-10-26 08:11:36(884): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/pmdg_777_winwing_cdu.py
+2025-10-26 08:11:36(884): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/prosim_737_winwing_cdu.py
+2025-10-26 08:11:36(885): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/prosim_a320_winwing_cdu.py
+2025-10-26 08:11:36(885): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/tfdi_md11_winwing_cdu.py
+2025-10-26 08:11:36(885): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/toliss_a3xx.py
+2025-10-26 08:11:36(886): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\Scripts/Winwing/zibo_737_800x.py
+2025-10-26 08:11:36(886): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\SharpDX.DirectInput.dll
+2025-10-26 08:11:36(886): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\SharpDX.DirectInput.pdb
+2025-10-26 08:11:36(886): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\SharpDX.DirectInput.xml
+2025-10-26 08:11:36(889): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\SharpDX.dll
+2025-10-26 08:11:36(889): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\SharpDX.pdb
+2025-10-26 08:11:36(889): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\SimConnect.dll
+2025-10-26 08:11:36(889): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Buffers.dll
+2025-10-26 08:11:36(891): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Buffers.xml
+2025-10-26 08:11:36(891): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.CodeDom.dll
+2025-10-26 08:11:36(891): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.CodeDom.xml
+2025-10-26 08:11:36(892): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Collections.Immutable.dll
+2025-10-26 08:11:36(893): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Collections.Immutable.xml
+2025-10-26 08:11:36(894): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Diagnostics.DiagnosticSource.dll
+2025-10-26 08:11:36(895): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Diagnostics.DiagnosticSource.xml
+2025-10-26 08:11:36(910): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Memory.dll
+2025-10-26 08:11:36(911): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Memory.xml
+2025-10-26 08:11:36(911): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Net.WebSockets.Client.Managed.dll
+2025-10-26 08:11:36(912): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Net.WebSockets.Client.Managed.xml
+2025-10-26 08:11:36(912): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Numerics.Vectors.dll
+2025-10-26 08:11:36(912): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Numerics.Vectors.xml
+2025-10-26 08:11:36(913): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Reactive.dll
+2025-10-26 08:11:36(916): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Reactive.xml
+2025-10-26 08:11:36(919): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Runtime.CompilerServices.Unsafe.dll
+2025-10-26 08:11:36(920): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Runtime.CompilerServices.Unsafe.xml
+2025-10-26 08:11:36(920): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Threading.Tasks.Extensions.dll
+2025-10-26 08:11:36(929): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\System.Threading.Tasks.Extensions.xml
+2025-10-26 08:11:36(929): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\vJoyInterface.dll
+2025-10-26 08:11:36(930): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\vJoyInterfaceWrap.dll
+2025-10-26 08:11:36(930): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\websocket-sharp.dll
+2025-10-26 08:11:36(931): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\websocket-sharp.xml
+2025-10-26 08:11:36(932): EXTRACTING : D:\DCSTOOLS\MobiFlightConnector-10.5.3.7\XPlaneConnector.dll
+2025-10-26 08:11:38(416): Installer start
+2025-10-26 08:11:39(762): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-10-26 08:11:39(763): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-10-26 08:11:39(764): GetInstalledVersion : detected -> 10.5.3.14
+2025-10-30 11:45:12(366): Installer start
+2025-10-30 11:45:13(308): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-10-30 11:45:13(318): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-10-30 11:45:13(318): GetInstalledVersion : detected -> 10.5.3.14
+2025-10-31 19:43:28(316): Installer start
+2025-10-31 19:43:29(474): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-10-31 19:43:29(475): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-10-31 19:43:29(475): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-02 18:35:12(588): Installer start
+2025-11-02 18:35:14(297): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-02 18:35:14(298): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-02 18:35:14(299): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-02 18:45:39(339): Installer start
+2025-11-02 18:45:40(129): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-02 18:45:40(129): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-02 18:45:40(130): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-02 18:59:02(863): Installer start
+2025-11-02 18:59:03(648): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-02 18:59:03(648): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-02 18:59:03(649): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-02 19:37:50(219): Installer start
+2025-11-02 19:37:51(404): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-02 19:37:51(405): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-02 19:37:51(405): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 07:55:37(888): Installer start
+2025-11-03 07:55:38(876): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 07:55:38(876): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 07:55:38(877): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 08:28:15(28): Installer start
+2025-11-03 08:28:15(878): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 08:28:15(878): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 08:28:15(878): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 08:34:28(388): Installer start
+2025-11-03 08:34:29(235): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 08:34:29(236): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 08:34:29(236): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 08:36:23(16): Installer start
+2025-11-03 08:36:23(863): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 08:36:23(864): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 08:36:23(865): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 08:36:50(43): Installer start
+2025-11-03 08:36:50(900): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 08:36:50(900): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 08:36:50(901): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 08:38:22(666): Installer start
+2025-11-03 08:38:23(501): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 08:38:23(501): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 08:38:23(501): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 08:41:10(199): Installer start
+2025-11-03 08:41:11(34): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 08:41:11(35): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 08:41:11(35): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 08:48:02(746): Installer start
+2025-11-03 08:48:03(605): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 08:48:03(605): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 08:48:03(606): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 08:54:15(996): Installer start
+2025-11-03 08:54:16(839): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 08:54:16(840): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 08:54:16(840): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 08:56:33(355): Installer start
+2025-11-03 08:56:34(245): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 08:56:34(246): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 08:56:34(246): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 08:59:53(310): Installer start
+2025-11-03 08:59:54(260): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 08:59:54(260): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 08:59:54(261): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 09:05:18(780): Installer start
+2025-11-03 09:05:19(729): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 09:05:19(729): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 09:05:19(729): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 09:08:35(807): Installer start
+2025-11-03 09:08:37(371): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 09:08:37(371): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 09:08:37(372): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 10:15:57(885): Installer start
+2025-11-03 10:15:58(756): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 10:15:58(757): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 10:15:58(757): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 14:24:28(138): Installer start
+2025-11-03 14:24:29(654): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 14:24:29(655): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 14:24:29(655): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 14:27:19(44): Installer start
+2025-11-03 14:27:20(265): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 14:27:20(266): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 14:27:20(267): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 14:28:50(682): Installer start
+2025-11-03 14:28:51(860): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 14:28:51(861): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 14:28:51(862): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 14:30:54(280): Installer start
+2025-11-03 14:30:55(477): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 14:30:55(478): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 14:30:55(479): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 14:45:54(119): Installer start
+2025-11-03 14:45:54(994): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 14:45:54(995): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 14:45:54(996): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 15:14:52(105): Installer start
+2025-11-03 15:14:53(559): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 15:14:53(559): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 15:14:53(560): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 16:49:02(633): Installer start
+2025-11-03 16:49:03(811): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 16:49:03(812): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 16:49:03(812): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 16:58:08(791): Installer start
+2025-11-03 16:58:09(954): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 16:58:09(954): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 16:58:09(955): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 17:05:11(558): Installer start
+2025-11-03 17:05:12(762): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 17:05:12(763): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 17:05:12(763): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 17:10:21(666): Installer start
+2025-11-03 17:10:22(830): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 17:10:22(831): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 17:10:22(831): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 17:12:02(806): Installer start
+2025-11-03 17:12:03(971): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 17:12:03(971): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 17:12:03(972): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 17:29:07(233): Installer start
+2025-11-03 17:29:08(570): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 17:29:08(571): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 17:29:08(571): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 17:34:43(635): Installer start
+2025-11-03 17:34:44(825): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 17:34:44(825): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 17:34:44(826): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 17:40:37(931): Installer start
+2025-11-03 17:40:39(148): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 17:40:39(149): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 17:40:39(149): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 18:57:27(978): Installer start
+2025-11-03 18:57:29(191): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 18:57:29(192): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 18:57:29(192): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 18:58:54(399): Installer start
+2025-11-03 18:58:55(599): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 18:58:55(599): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 18:58:55(599): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 19:20:16(714): Installer start
+2025-11-03 19:20:18(48): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 19:20:18(48): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 19:20:18(69): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 19:26:55(820): Installer start
+2025-11-03 19:26:56(991): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 19:26:56(992): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 19:26:56(993): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-03 20:31:44(119): Installer start
+2025-11-03 20:31:45(307): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-03 20:31:45(308): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-03 20:31:45(308): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-04 15:08:12(845): Installer start
+2025-11-04 15:08:14(933): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-04 15:08:14(934): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-04 15:08:14(934): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-04 20:26:56(904): Installer start
+2025-11-04 20:26:58(647): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-04 20:26:58(648): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-04 20:26:58(649): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-05 20:32:40(110): Installer start
+2025-11-05 20:32:41(712): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-05 20:32:41(712): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-05 20:32:41(714): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 12:33:30(878): Installer start
+2025-11-06 12:33:31(804): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 12:33:31(805): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 12:33:31(806): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 14:01:05(246): Installer start
+2025-11-06 14:01:06(271): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 14:01:06(272): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 14:01:06(272): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 14:10:21(138): Installer start
+2025-11-06 14:10:22(12): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 14:10:22(12): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 14:10:22(13): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 14:16:25(808): Installer start
+2025-11-06 14:16:26(716): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 14:16:26(717): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 14:16:26(718): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 14:17:09(636): Installer start
+2025-11-06 14:17:11(446): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 14:17:11(446): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 14:17:11(447): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 14:19:35(887): Installer start
+2025-11-06 14:19:36(796): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 14:19:36(797): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 14:19:36(798): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 14:23:08(871): Installer start
+2025-11-06 14:23:09(748): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 14:23:09(748): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 14:23:09(750): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 14:28:49(840): Installer start
+2025-11-06 14:28:50(749): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 14:28:50(750): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 14:28:50(750): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 14:37:39(794): Installer start
+2025-11-06 14:37:40(689): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 14:37:40(690): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 14:37:40(690): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 14:39:47(30): Installer start
+2025-11-06 14:39:48(883): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 14:39:48(883): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 14:39:48(884): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 14:42:36(14): Installer start
+2025-11-06 14:42:37(401): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 14:42:37(401): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 14:42:37(402): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 14:44:50(293): Installer start
+2025-11-06 14:44:51(179): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 14:44:51(179): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 14:44:51(180): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 18:55:42(104): Installer start
+2025-11-06 18:55:43(832): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 18:55:43(832): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 18:55:43(833): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 21:25:31(637): Installer start
+2025-11-06 21:25:33(792): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 21:25:33(792): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 21:25:33(792): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 21:27:07(556): Installer start
+2025-11-06 21:27:09(655): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 21:27:09(657): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 21:27:09(657): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 22:09:34(70): Installer start
+2025-11-06 22:09:35(678): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 22:09:35(679): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 22:09:35(679): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 22:10:06(742): Installer start
+2025-11-06 22:10:07(621): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 22:10:07(621): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 22:10:07(622): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 22:10:46(199): Installer start
+2025-11-06 22:10:47(856): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 22:10:47(857): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 22:10:47(858): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 22:11:30(807): Installer start
+2025-11-06 22:11:31(706): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 22:11:31(708): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 22:11:31(708): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 22:23:50(608): Installer start
+2025-11-06 22:23:51(629): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 22:23:51(629): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 22:23:51(630): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 22:24:23(337): Installer start
+2025-11-06 22:24:25(174): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 22:24:25(176): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 22:24:25(176): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-06 22:24:53(199): Installer start
+2025-11-06 22:24:54(863): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-06 22:24:54(864): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-06 22:24:54(864): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-07 09:48:26(743): Installer start
+2025-11-07 09:48:27(713): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-07 09:48:27(713): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-07 09:48:27(714): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-07 10:00:36(105): Installer start
+2025-11-07 10:00:37(10): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-07 10:00:37(10): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-07 10:00:37(11): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-07 10:10:41(152): Installer start
+2025-11-07 10:10:42(108): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-07 10:10:42(109): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-07 10:10:42(110): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-07 10:11:57(744): Installer start
+2025-11-07 10:11:58(642): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-07 10:11:58(642): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-07 10:11:58(642): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-07 10:27:01(399): Installer start
+2025-11-07 10:27:02(264): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-07 10:27:02(264): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-07 10:27:02(265): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-07 10:30:18(323): Installer start
+2025-11-07 10:30:19(288): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-07 10:30:19(288): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-07 10:30:19(289): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-07 10:30:50(181): Installer start
+2025-11-07 10:30:51(70): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-07 10:30:51(71): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-07 10:30:51(71): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-07 19:31:39(791): Installer start
+2025-11-07 19:31:40(716): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-07 19:31:40(717): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-07 19:31:40(717): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-07 19:35:30(228): Installer start
+2025-11-07 19:35:32(711): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-07 19:35:32(711): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-07 19:35:32(712): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-07 19:51:21(778): Installer start
+2025-11-07 19:51:23(568): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-07 19:51:23(569): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-07 19:51:23(570): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-07 19:53:01(461): Installer start
+2025-11-07 19:53:03(116): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-07 19:53:03(117): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-07 19:53:03(117): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-07 19:57:57(727): Installer start
+2025-11-07 19:57:58(899): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-07 19:57:58(899): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-07 19:57:58(900): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 09:29:44(728): Installer start
+2025-11-08 09:29:45(600): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 09:29:45(601): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 09:29:45(601): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 09:30:49(89): Installer start
+2025-11-08 09:30:50(143): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 09:30:50(144): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 09:30:50(144): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 09:33:06(307): Installer start
+2025-11-08 09:33:07(271): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 09:33:07(272): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 09:33:07(272): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 09:44:37(106): Installer start
+2025-11-08 09:44:38(407): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 09:44:38(407): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 09:44:38(408): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 09:45:59(170): Installer start
+2025-11-08 09:46:00(707): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 09:46:00(708): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 09:46:00(708): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 09:47:10(867): Installer start
+2025-11-08 09:47:11(832): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 09:47:11(832): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 09:47:11(833): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 09:56:10(199): Installer start
+2025-11-08 09:56:11(60): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 09:56:11(61): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 09:56:11(61): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 10:06:44(450): Installer start
+2025-11-08 10:06:46(309): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 10:06:46(309): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 10:06:46(310): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 10:51:02(480): Installer start
+2025-11-08 10:51:03(433): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 10:51:03(433): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 10:51:03(434): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 10:59:21(920): Installer start
+2025-11-08 10:59:22(830): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 10:59:22(830): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 10:59:22(831): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 11:00:10(462): Installer start
+2025-11-08 11:00:11(722): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 11:00:11(722): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 11:00:11(723): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 11:03:19(202): Installer start
+2025-11-08 11:03:20(78): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 11:03:20(78): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 11:03:20(79): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 11:06:59(619): Installer start
+2025-11-08 11:07:00(495): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 11:07:00(496): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 11:07:00(497): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 11:09:08(713): Installer start
+2025-11-08 11:09:09(637): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 11:09:09(637): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 11:09:09(638): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 20:07:58(76): Installer start
+2025-11-08 20:07:59(494): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 20:07:59(496): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 20:07:59(496): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 20:14:48(402): Installer start
+2025-11-08 20:14:49(311): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 20:14:49(312): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 20:14:49(312): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-08 20:16:42(791): Installer start
+2025-11-08 20:16:45(462): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-08 20:16:45(462): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-08 20:16:45(463): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-09 18:18:13(870): Installer start
+2025-11-09 18:18:14(752): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-09 18:18:14(753): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-09 18:18:14(753): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-09 18:22:34(978): Installer start
+2025-11-09 18:22:35(845): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-09 18:22:35(845): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-09 18:22:35(846): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-09 20:12:17(968): Installer start
+2025-11-09 20:12:18(940): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-09 20:12:18(941): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-09 20:12:18(942): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-11 06:59:39(56): Installer start
+2025-11-11 06:59:40(189): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-11 06:59:40(190): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-11 06:59:40(190): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-11 07:01:34(136): Installer start
+2025-11-11 07:01:34(993): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-11 07:01:34(993): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-11 07:01:34(993): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-11 07:02:10(216): Installer start
+2025-11-11 07:02:11(103): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-11 07:02:11(104): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-11 07:02:11(104): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-11 17:34:36(981): Installer start
+2025-11-11 17:34:38(4): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-11 17:34:38(4): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-11 17:34:38(4): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-15 09:17:14(807): Installer start
+2025-11-15 09:17:15(669): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-15 09:17:15(670): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-15 09:17:15(670): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-20 14:17:23(623): Installer start
+2025-11-20 14:17:24(656): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-20 14:17:24(657): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-20 14:17:24(657): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-22 11:23:27(257): Installer start
+2025-11-22 11:23:28(242): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-22 11:23:28(242): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-22 11:23:28(243): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-22 11:27:01(284): Installer start
+2025-11-22 11:27:02(226): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-22 11:27:02(226): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-22 11:27:02(227): GetInstalledVersion : detected -> 10.5.3.14
+2025-11-29 17:44:51(554): Installer start
+2025-11-29 17:44:52(449): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-11-29 17:44:52(449): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-11-29 17:44:52(450): GetInstalledVersion : detected -> 10.5.3.14
+2025-12-02 11:08:27(708): Installer start
+2025-12-02 11:08:29(696): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-12-02 11:08:29(698): GetTheLastVersionNumberAvailable -> 10.5.3.14
+2025-12-02 11:08:29(698): GetInstalledVersion : detected -> 10.5.3.14
+2025-12-17 11:53:59(60): Installer start
+2025-12-17 11:54:00(177): ExternAskToCheckLastVersion START from args -> Check BETA True
+2025-12-17 11:54:00(178): GetTheLastVersionNumberAvailable -> 10.5.3.15
+2025-12-17 11:54:00(178): GetInstalledVersion : detected -> 10.5.3.14
+2026-01-07 11:12:36(864): Installer start
+2026-01-07 11:12:37(618): ExternAskToCheckLastVersion START from args -> Check BETA True
+2026-01-07 11:12:37(619): GetTheLastVersionNumberAvailable -> 10.5.3.18
+2026-01-07 11:12:37(619): GetInstalledVersion : detected -> 10.5.3.14
+2026-01-12 16:43:29(584): Installer start
+2026-01-12 16:43:30(931): ExternAskToCheckLastVersion START from args -> Check BETA True
+2026-01-12 16:43:30(931): GetTheLastVersionNumberAvailable -> 10.5.3.20
+2026-01-12 16:43:30(932): GetInstalledVersion : detected -> 10.5.3.14

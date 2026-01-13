@@ -1,0 +1,1087 @@
+01/12/2026 16:43:25(275): MainForm.InitializeLogging(): MobiFlight version 10.5.3.14
+01/12/2026 16:43:25(276): MainForm.InitializeLogging(): Logger initialized Debug
+01/12/2026 16:43:26(397): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for MobiFlight Mega (Arduino Mega 2560)
+01/12/2026 16:43:26(951): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for MobiFlight Micro (Arduino Pro Micro)
+01/12/2026 16:43:27(136): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for MobiFlight Nano (Arduino Nano)
+01/12/2026 16:43:27(280): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for MobiFlight Uno (Arduino Uno)
+01/12/2026 16:43:27(333): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for MobiFlight RaspiPico (Raspberry Pico)
+01/12/2026 16:43:27(355): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for CoreFlightTech ADF (CoreFlightTech ADF)
+01/12/2026 16:43:27(619): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for CoreFlightTech ATC (CoreFlightTech ATC)
+01/12/2026 16:43:27(710): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for CoreFlightTech COMM (CoreFlightTech COMM)
+01/12/2026 16:43:27(735): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for CoreFlightTech EFIS (CoreFlightTech EFIS)
+01/12/2026 16:43:27(760): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for CoreFlightTech FCU (CoreFlightTech FCU)
+01/12/2026 16:43:27(820): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for CoreFlightTech Landing Gear (CoreFlightTech Landing Gear)
+01/12/2026 16:43:27(852): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for CoreFlightTech MCP (CoreFlightTech MCP)
+01/12/2026 16:43:27(969): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for CoreFlightTech NAV (CoreFlightTech NAV)
+01/12/2026 16:43:28(46): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for Elral_Tuomas GNC255 Pico (Elral/Tuomas GNC255 Pico)
+01/12/2026 16:43:28(153): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for Kav Mega (Kav Mega)
+01/12/2026 16:43:28(243): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for Kav RaspiPico (Kav RaspiPico)
+01/12/2026 16:43:28(262): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for Mini Overhead Panel RaspiPico (Mini Overhead Panel)
+01/12/2026 16:43:28(326): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for miniCOCKPIT miniFCU mega (miniCOCKPIT miniFCU)
+01/12/2026 16:43:28(412): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for MobiFlight GenericI2C Mega (Mobiflight GenericI2C Mega)
+01/12/2026 16:43:28(460): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for MobiFlight GenericI2C RaspiPico (MobiFlight GenericI2C RaspiPico)
+01/12/2026 16:43:28(475): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for MobiFlight GNC255 Mega (MobiFlight GNC255 Mega)
+01/12/2026 16:43:28(482): <>c.<LoadDefinitions>b__8_0(): Loaded board definition for MobiFlight GNC255 Pico (MobiFlight GNC255 Pico)
+01/12/2026 16:43:28(591): <>c.<LoadDefinitions>b__4_0(): Loaded custom device definition for Garmin GNC255 (1.0.1)
+01/12/2026 16:43:28(643): <>c.<LoadDefinitions>b__4_0(): Loaded custom device definition for Kav's Battery LCD (1.0.1)
+01/12/2026 16:43:28(665): <>c.<LoadDefinitions>b__4_0(): Loaded custom device definition for Kav's EFIS LCD (1.5.1)
+01/12/2026 16:43:28(684): <>c.<LoadDefinitions>b__4_0(): Loaded custom device definition for Kav's FCU LCD (1.5.1)
+01/12/2026 16:43:28(703): <>c.<LoadDefinitions>b__4_0(): Loaded custom device definition for Kav's RAD/TCAS LCD (1.0.1)
+01/12/2026 16:43:28(763): <>c.<LoadDefinitions>b__4_0(): Loaded custom device definition for Kav's Rudder LCD (1.0.1)
+01/12/2026 16:43:28(813): <>c.<LoadDefinitions>b__4_0(): Loaded custom device definition for miniEFIS LED and LCD (1.0.1)
+01/12/2026 16:43:28(825): <>c.<LoadDefinitions>b__4_0(): Loaded custom device definition for miniFCU LCD (1.0.1)
+01/12/2026 16:43:28(847): <>c.<LoadDefinitions>b__4_0(): Loaded custom device definition for MobiFlight Generic I2C (1.0.0)
+01/12/2026 16:43:28(853): <>c.<LoadDefinitions>b__4_0(): Loaded custom device definition for MobiFlight OLED GNC255 (1.0.0)
+01/12/2026 16:43:29(309): AutoUpdateChecker.CheckForUpdate(): Checking for BETA update...
+01/12/2026 16:43:30(939): AutoUpdateChecker.CheckForUpdate(): Found a new version: 10.5.3.20 BETA.
+01/12/2026 16:43:32(734): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for Alpha Flight Controls
+01/12/2026 16:43:32(767): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for Bravo Throttle Quadrant
+01/12/2026 16:43:32(773): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for Octavi
+01/12/2026 16:43:32(779): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for Saitek Aviator Stick
+01/12/2026 16:43:32(787): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for T.A320 Copilot
+01/12/2026 16:43:32(793): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for T.A320 Pilot
+01/12/2026 16:43:32(798): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for S-TECS MODERN THROTTLE MAX
+01/12/2026 16:43:32(803): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for S-TECS MODERN THROTTLE MAX STEM
+01/12/2026 16:43:32(808): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for S-TECS MODERN THROTTLE MAX STEM FSM.GA
+01/12/2026 16:43:32(812): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for S-TECS MODERN THROTTLE MINI
+01/12/2026 16:43:32(818): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for S-TECS MODERN THROTTLE MINI PLUS
+01/12/2026 16:43:32(822): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for S-TECS MODERN THROTTLE STANDARD
+01/12/2026 16:43:32(828): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for S-TECS MODERN THROTTLE STANDARD STEM
+01/12/2026 16:43:32(832): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO F14
+01/12/2026 16:43:32(836): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO KG12
+01/12/2026 16:43:32(841): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO L
+01/12/2026 16:43:32(846): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO L SEM
+01/12/2026 16:43:32(850): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO OT L
+01/12/2026 16:43:32(855): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO OT L SEM
+01/12/2026 16:43:32(860): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO OT R
+01/12/2026 16:43:32(864): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO OT R SEM
+01/12/2026 16:43:32(868): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO R
+01/12/2026 16:43:32(873): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO R FSM.GA
+01/12/2026 16:43:32(879): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO R SEM
+01/12/2026 16:43:32(884): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO R SEM FSM.GA
+01/12/2026 16:43:32(889): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO R SEM THQ
+01/12/2026 16:43:32(893): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO R SEM THQx2
+01/12/2026 16:43:32(897): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO R THQ
+01/12/2026 16:43:32(901): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator EVO R THQx2
+01/12/2026 16:43:32(907): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT F14
+01/12/2026 16:43:32(911): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT KG12
+01/12/2026 16:43:32(915): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT L
+01/12/2026 16:43:32(920): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT L SEM
+01/12/2026 16:43:32(925): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT OT L
+01/12/2026 16:43:32(929): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT OT L SEM
+01/12/2026 16:43:32(934): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT OT R
+01/12/2026 16:43:32(939): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT OT R SEM
+01/12/2026 16:43:32(943): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT R
+01/12/2026 16:43:32(947): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT R FSM.GA
+01/12/2026 16:43:32(952): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT R SEM
+01/12/2026 16:43:32(957): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT R SEM FSM.GA
+01/12/2026 16:43:32(962): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT R SEM THQ
+01/12/2026 16:43:32(969): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT R SEM THQx2
+01/12/2026 16:43:32(976): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT R THQ
+01/12/2026 16:43:32(981): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBsim Gladiator NXT R THQx2
+01/12/2026 16:43:32(985): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBSim NXT FSM.GA
+01/12/2026 16:43:33(5): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBSim NXT SEM
+01/12/2026 16:43:33(33): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBSim NXT SEM THQ
+01/12/2026 16:43:33(50): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBSim NXT SEM THQx2
+01/12/2026 16:43:33(62): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBSim NXT SEM THQx2 FSM.GA
+01/12/2026 16:43:33(89): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBSim NXT SEM THQx3
+01/12/2026 16:43:33(100): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBSim NXT THQ
+01/12/2026 16:43:33(118): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBSim NXT THQx2 FSM.GA
+01/12/2026 16:43:33(136): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for VKBSim NXT THQx3 FSM.GA
+01/12/2026 16:43:33(164): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for FCU Cube
+01/12/2026 16:43:33(175): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING PDC-3M-L
+01/12/2026 16:43:33(199): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING PDC-3M-R
+01/12/2026 16:43:33(271): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING 3N PDC L
+01/12/2026 16:43:33(276): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING 3N PDC R
+01/12/2026 16:43:33(281): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING URSA MINOR 32 Throttle Metal L
+01/12/2026 16:43:33(285): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING URSA MINOR 32 Throttle Metal R
+01/12/2026 16:43:33(290): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING FCU
+01/12/2026 16:43:33(294): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING FCU-320 + EFIS-320L
+01/12/2026 16:43:33(299): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING FCU-320 + EFIS-320L + EFIS-320R
+01/12/2026 16:43:33(303): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING FCU-320 + EFIS-320R
+01/12/2026 16:43:33(308): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING MCDU-32-CAPTAIN
+01/12/2026 16:43:33(312): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING MCDU-32-CO-PILOT
+01/12/2026 16:43:33(316): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING MCDU-32-OBSERVER
+01/12/2026 16:43:33(321): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING PAP3
+01/12/2026 16:43:33(326): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING PFP-3N-CAPTAIN
+01/12/2026 16:43:33(348): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING PFP-3N-CO-PILOT
+01/12/2026 16:43:33(353): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING PFP-3N-OBSERVER
+01/12/2026 16:43:33(382): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING PFP-4-CAPTAIN
+01/12/2026 16:43:33(386): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING PFP-4-CO-PILOT
+01/12/2026 16:43:33(392): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING PFP-4-OBSERVER
+01/12/2026 16:43:33(396): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING PFP-7-CAPTAIN
+01/12/2026 16:43:33(401): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING PFP-7-CO-PILOT
+01/12/2026 16:43:33(405): <>c.<LoadDefinitions>b__17_0(): Loaded joystick definition for WINWING PFP-7-OBSERVER
+01/12/2026 16:43:33(456): <>c.<Load>b__17_0(): Loaded midiBoard definition for MPK mini 3
+01/12/2026 16:43:33(477): <>c.<Load>b__17_0(): Loaded midiBoard definition for APC Key 25
+01/12/2026 16:43:33(546): <>c.<Load>b__17_0(): Loaded midiBoard definition for MPD218
+01/12/2026 16:43:33(553): <>c.<Load>b__17_0(): Loaded midiBoard definition for MPK mini play
+01/12/2026 16:43:33(559): <>c.<Load>b__17_0(): Loaded midiBoard definition for X-TOUCH MINI
+01/12/2026 16:43:33(563): <>c.<Load>b__17_0(): Loaded midiBoard definition for Intech Studio: AC  
+01/12/2026 16:43:33(568): <>c.<Load>b__17_0(): Loaded midiBoard definition for nanoKONTROL2 1 SLIDER/KNOB
+01/12/2026 16:43:33(621): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping fslabs_winwing_cdu.py.
+01/12/2026 16:43:33(622): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping fenix_winwing_cdu.py.
+01/12/2026 16:43:33(622): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping pmdg_737_winwing_cdu.py.
+01/12/2026 16:43:33(622): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping pmdg_777_winwing_cdu.py.
+01/12/2026 16:43:33(623): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping ifly_737_winwing_cdu.py.
+01/12/2026 16:43:33(623): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping tfdi_md11_winwing_cdu.py.
+01/12/2026 16:43:33(623): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping prosim_a320_winwing_cdu.py.
+01/12/2026 16:43:33(624): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping prosim_737_winwing_cdu.py.
+01/12/2026 16:43:33(624): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping fbw_a32nx_winwing_cdu.py.
+01/12/2026 16:43:33(624): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping maddogx_winwing_cdu.py.
+01/12/2026 16:43:33(625): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping headwind_a33_winwing_cdu.py.
+01/12/2026 16:43:33(625): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping aerosoft_crj_winwing_cdu.py.
+01/12/2026 16:43:33(625): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping flightfactor_75_76.py.
+01/12/2026 16:43:33(626): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping flightfactor_75_76.py.
+01/12/2026 16:43:33(626): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping flightfactor_777v2.py.
+01/12/2026 16:43:33(626): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping toliss_a3xx.py.
+01/12/2026 16:43:33(626): ScriptRunner.ReadConfiguration(): ScriptRunner - Add mapping zibo_737_800x.py.
+01/12/2026 16:43:33(627): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script aerosoft_crj_winwing_cdu.py.
+01/12/2026 16:43:33(628): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script fbw_a32nx_winwing_cdu.py.
+01/12/2026 16:43:33(628): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script fenix_winwing_cdu.py.
+01/12/2026 16:43:33(628): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script flightfactor_75_76.py.
+01/12/2026 16:43:33(628): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script flightfactor_777v2.py.
+01/12/2026 16:43:33(629): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script fslabs_winwing_cdu.py.
+01/12/2026 16:43:33(629): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script headwind_a33_winwing_cdu.py.
+01/12/2026 16:43:33(629): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script ifly_737_winwing_cdu.py.
+01/12/2026 16:43:33(629): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script maddogx_winwing_cdu.py.
+01/12/2026 16:43:33(630): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script pmdg_737_winwing_cdu.py.
+01/12/2026 16:43:33(630): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script pmdg_777_winwing_cdu.py.
+01/12/2026 16:43:33(630): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script prosim_737_winwing_cdu.py.
+01/12/2026 16:43:33(630): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script prosim_a320_winwing_cdu.py.
+01/12/2026 16:43:33(631): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script tfdi_md11_winwing_cdu.py.
+01/12/2026 16:43:33(631): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script toliss_a3xx.py.
+01/12/2026 16:43:33(632): ScriptRunner.GetAvailableScripts(): ScriptRunner - Add script zibo_737_800x.py.
+01/12/2026 16:43:33(858): <SerialPortMonitor_PortAvailable>d__31.MoveNext(): Port detected: COM31 Raspberry Pico
+01/12/2026 16:43:33(992): MobiFlightModule.Connect(): Connecting to COM31 - Baud rate: 115200, DtrEnable: True
+01/12/2026 16:43:34(1): MobiFlightModule.Connect(): MobiflightModule.connect: Connected to Raspberry Pico at COM31 of type MobiFlight RaspiPico (DTR=>True).
+01/12/2026 16:43:34(25): <>c.<Connect>b__26_1(): Found MidiOutput: Microsoft GS Wavetable Synth, Index 0.
+01/12/2026 16:43:34(61): <Connect>d__27.MoveNext(): Found attached DirectInput device: F16 MFD 1 Type: Supplemental SubType: 258.
+01/12/2026 16:43:34(64): <Connect>d__27.MoveNext(): Ignore attached joystick device: F16 MFD 1.
+01/12/2026 16:43:34(64): <Connect>d__27.MoveNext(): Found attached DirectInput device: WINWING MCDU-32-CAPTAIN Type: Supplemental SubType: 258.
+01/12/2026 16:43:34(171): WinwingCdu..ctor(): WinwingCdu - New WinwingCdu ProductId=BB36
+01/12/2026 16:43:34(184): <Connect>d__27.MoveNext(): Adding attached joystick device: WINWING MCDU-32-CAPTAIN Buttons: 128 Axis: 2.
+01/12/2026 16:43:34(188): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 40 Usage: 1 Button: 按钮 0 Label: Line-Select-Key 1L.
+01/12/2026 16:43:34(188): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 41 Usage: 2 Button: 按钮 1 Label: Line-Select-Key 2L.
+01/12/2026 16:43:34(188): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 42 Usage: 3 Button: 按钮 2 Label: Line-Select-Key 3L.
+01/12/2026 16:43:34(189): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 43 Usage: 4 Button: 按钮 3 Label: Line-Select-Key 4L.
+01/12/2026 16:43:34(189): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 44 Usage: 5 Button: 按钮 4 Label: Line-Select-Key 5L.
+01/12/2026 16:43:34(189): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 45 Usage: 6 Button: 按钮 5 Label: Line-Select-Key 6L.
+01/12/2026 16:43:34(190): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 46 Usage: 7 Button: 按钮 6 Label: Line-Select-Key 1R.
+01/12/2026 16:43:34(191): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 47 Usage: 8 Button: 按钮 7 Label: Line-Select-Key 2R.
+01/12/2026 16:43:34(191): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 48 Usage: 9 Button: 按钮 8 Label: Line-Select-Key 3R.
+01/12/2026 16:43:34(191): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 49 Usage: 10 Button: 按钮 9 Label: Line-Select-Key 4R.
+01/12/2026 16:43:34(191): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 50 Usage: 11 Button: 按钮 10 Label: Line-Select-Key 5R.
+01/12/2026 16:43:34(192): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 51 Usage: 12 Button: 按钮 11 Label: Line-Select-Key 6R.
+01/12/2026 16:43:34(192): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 52 Usage: 13 Button: 按钮 12 Label: DIR Button.
+01/12/2026 16:43:34(193): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 53 Usage: 14 Button: 按钮 13 Label: PROG Button.
+01/12/2026 16:43:34(193): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 54 Usage: 15 Button: 按钮 14 Label: PERF Button.
+01/12/2026 16:43:34(194): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 55 Usage: 16 Button: 按钮 15 Label: INIT Button.
+01/12/2026 16:43:34(194): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 56 Usage: 17 Button: 按钮 16 Label: DATA Button.
+01/12/2026 16:43:34(194): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 57 Usage: 18 Button: 按钮 17 Label: Blank Button R.
+01/12/2026 16:43:34(194): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 58 Usage: 19 Button: 按钮 18 Label: BRT Button.
+01/12/2026 16:43:34(195): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 59 Usage: 20 Button: 按钮 19 Label: F-PLN Button.
+01/12/2026 16:43:34(195): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 60 Usage: 21 Button: 按钮 20 Label: RAD NAV Button.
+01/12/2026 16:43:34(196): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 61 Usage: 22 Button: 按钮 21 Label: FUEL PRED Button.
+01/12/2026 16:43:34(196): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 62 Usage: 23 Button: 按钮 22 Label: SEC F-PLN Button.
+01/12/2026 16:43:34(196): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 63 Usage: 24 Button: 按钮 23 Label: ATC COMM Button.
+01/12/2026 16:43:34(197): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 64 Usage: 25 Button: 按钮 24 Label: MCDU MENU Button.
+01/12/2026 16:43:34(197): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 65 Usage: 26 Button: 按钮 25 Label: DIM Button.
+01/12/2026 16:43:34(197): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 66 Usage: 27 Button: 按钮 26 Label: AIRPORT Button.
+01/12/2026 16:43:34(198): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 67 Usage: 28 Button: 按钮 27 Label: Blank Button L.
+01/12/2026 16:43:34(198): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 68 Usage: 29 Button: 按钮 28 Label: Left-Arrow Button.
+01/12/2026 16:43:34(198): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 69 Usage: 30 Button: 按钮 29 Label: Up-Arrow Button.
+01/12/2026 16:43:34(199): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 70 Usage: 31 Button: 按钮 30 Label: Right-Arrow Button.
+01/12/2026 16:43:34(199): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 71 Usage: 32 Button: 按钮 31 Label: Down-Arrow Button.
+01/12/2026 16:43:34(199): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 72 Usage: 33 Button: 按钮 32 Label: 1 Button.
+01/12/2026 16:43:34(200): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 73 Usage: 34 Button: 按钮 33 Label: 2 Button.
+01/12/2026 16:43:34(200): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 74 Usage: 35 Button: 按钮 34 Label: 3 Button.
+01/12/2026 16:43:34(200): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 75 Usage: 36 Button: 按钮 35 Label: 4 Button.
+01/12/2026 16:43:34(200): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 76 Usage: 37 Button: 按钮 36 Label: 5 Button.
+01/12/2026 16:43:34(200): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 77 Usage: 38 Button: 按钮 37 Label: 6 Button.
+01/12/2026 16:43:34(201): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 78 Usage: 39 Button: 按钮 38 Label: 7 Button.
+01/12/2026 16:43:34(201): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 79 Usage: 40 Button: 按钮 39 Label: 8 Button.
+01/12/2026 16:43:34(202): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 80 Usage: 41 Button: 按钮 40 Label: 9 Button.
+01/12/2026 16:43:34(202): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 81 Usage: 42 Button: 按钮 41 Label: . Button.
+01/12/2026 16:43:34(203): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 82 Usage: 43 Button: 按钮 42 Label: 0 Button.
+01/12/2026 16:43:34(203): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 83 Usage: 44 Button: 按钮 43 Label: +/- Button.
+01/12/2026 16:43:34(203): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 84 Usage: 45 Button: 按钮 44 Label: A Button.
+01/12/2026 16:43:34(204): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 85 Usage: 46 Button: 按钮 45 Label: B Button.
+01/12/2026 16:43:34(204): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 86 Usage: 47 Button: 按钮 46 Label: C Button.
+01/12/2026 16:43:34(204): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 87 Usage: 48 Button: 按钮 47 Label: D Button.
+01/12/2026 16:43:34(205): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 88 Usage: 49 Button: 按钮 48 Label: E Button.
+01/12/2026 16:43:34(205): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 89 Usage: 50 Button: 按钮 49 Label: F Button.
+01/12/2026 16:43:34(205): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 90 Usage: 51 Button: 按钮 50 Label: G Button.
+01/12/2026 16:43:34(206): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 91 Usage: 52 Button: 按钮 51 Label: H Button.
+01/12/2026 16:43:34(206): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 92 Usage: 53 Button: 按钮 52 Label: I Button.
+01/12/2026 16:43:34(206): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 93 Usage: 54 Button: 按钮 53 Label: J Button.
+01/12/2026 16:43:34(206): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 94 Usage: 55 Button: 按钮 54 Label: K Button.
+01/12/2026 16:43:34(207): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 95 Usage: 56 Button: 按钮 55 Label: L Button.
+01/12/2026 16:43:34(207): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 96 Usage: 57 Button: 按钮 56 Label: M Button.
+01/12/2026 16:43:34(208): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 97 Usage: 58 Button: 按钮 57 Label: N Button.
+01/12/2026 16:43:34(208): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 98 Usage: 59 Button: 按钮 58 Label: O Button.
+01/12/2026 16:43:34(208): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 99 Usage: 60 Button: 按钮 59 Label: P Button.
+01/12/2026 16:43:34(209): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 100 Usage: 61 Button: 按钮 60 Label: Q Button.
+01/12/2026 16:43:34(209): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 101 Usage: 62 Button: 按钮 61 Label: R Button.
+01/12/2026 16:43:34(210): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 102 Usage: 63 Button: 按钮 62 Label: S Button.
+01/12/2026 16:43:34(210): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 103 Usage: 64 Button: 按钮 63 Label: T Button.
+01/12/2026 16:43:34(210): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 104 Usage: 65 Button: 按钮 64 Label: U Button.
+01/12/2026 16:43:34(210): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 105 Usage: 66 Button: 按钮 65 Label: V Button.
+01/12/2026 16:43:34(211): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 106 Usage: 67 Button: 按钮 66 Label: W Button.
+01/12/2026 16:43:34(212): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 107 Usage: 68 Button: 按钮 67 Label: X Button.
+01/12/2026 16:43:34(212): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 108 Usage: 69 Button: 按钮 68 Label: Y Button.
+01/12/2026 16:43:34(212): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 109 Usage: 70 Button: 按钮 69 Label: Z Button.
+01/12/2026 16:43:34(212): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 110 Usage: 71 Button: 按钮 70 Label: / Button.
+01/12/2026 16:43:34(213): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 111 Usage: 72 Button: 按钮 71 Label: SP Button.
+01/12/2026 16:43:34(214): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 112 Usage: 73 Button: 按钮 72 Label: OVFY Button.
+01/12/2026 16:43:34(214): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 113 Usage: 74 Button: 按钮 73 Label: CLR Button.
+01/12/2026 16:43:34(214): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 114 Usage: 75 Button: 按钮 74 Label: Button 75.
+01/12/2026 16:43:34(215): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 115 Usage: 76 Button: 按钮 75 Label: Button 76.
+01/12/2026 16:43:34(215): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 116 Usage: 77 Button: 按钮 76 Label: Button 77.
+01/12/2026 16:43:34(216): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 117 Usage: 78 Button: 按钮 77 Label: Button 78.
+01/12/2026 16:43:34(216): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 118 Usage: 79 Button: 按钮 78 Label: Button 79.
+01/12/2026 16:43:34(216): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 119 Usage: 80 Button: 按钮 79 Label: Button 80.
+01/12/2026 16:43:34(216): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 120 Usage: 81 Button: 按钮 80 Label: Button 81.
+01/12/2026 16:43:34(217): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 121 Usage: 82 Button: 按钮 81 Label: Button 82.
+01/12/2026 16:43:34(217): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 122 Usage: 83 Button: 按钮 82 Label: Button 83.
+01/12/2026 16:43:34(218): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 123 Usage: 84 Button: 按钮 83 Label: Button 84.
+01/12/2026 16:43:34(218): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 124 Usage: 85 Button: 按钮 84 Label: Button 85.
+01/12/2026 16:43:34(218): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 125 Usage: 86 Button: 按钮 85 Label: Button 86.
+01/12/2026 16:43:34(219): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 126 Usage: 87 Button: 按钮 86 Label: Button 87.
+01/12/2026 16:43:34(219): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 127 Usage: 88 Button: 按钮 87 Label: Button 88.
+01/12/2026 16:43:34(219): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 128 Usage: 89 Button: 按钮 88 Label: Button 89.
+01/12/2026 16:43:34(220): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 129 Usage: 90 Button: 按钮 89 Label: Button 90.
+01/12/2026 16:43:34(220): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 130 Usage: 91 Button: 按钮 90 Label: Button 91.
+01/12/2026 16:43:34(220): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 131 Usage: 92 Button: 按钮 91 Label: Button 92.
+01/12/2026 16:43:34(221): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 132 Usage: 93 Button: 按钮 92 Label: Button 93.
+01/12/2026 16:43:34(221): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 133 Usage: 94 Button: 按钮 93 Label: Button 94.
+01/12/2026 16:43:34(222): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 134 Usage: 95 Button: 按钮 94 Label: Button 95.
+01/12/2026 16:43:34(222): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 135 Usage: 96 Button: 按钮 95 Label: Button 96.
+01/12/2026 16:43:34(222): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 136 Usage: 97 Button: 按钮 96 Label: Button 97.
+01/12/2026 16:43:34(223): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 137 Usage: 98 Button: 按钮 97 Label: Button 98.
+01/12/2026 16:43:34(223): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 138 Usage: 99 Button: 按钮 98 Label: Button 99.
+01/12/2026 16:43:34(224): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 139 Usage: 100 Button: 按钮 99 Label: Button 100.
+01/12/2026 16:43:34(224): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 140 Usage: 101 Button: 按钮 100 Label: Button 101.
+01/12/2026 16:43:34(224): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 141 Usage: 102 Button: 按钮 101 Label: Button 102.
+01/12/2026 16:43:34(225): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 142 Usage: 103 Button: 按钮 102 Label: Button 103.
+01/12/2026 16:43:34(225): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 143 Usage: 104 Button: 按钮 103 Label: Button 104.
+01/12/2026 16:43:34(226): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 144 Usage: 105 Button: 按钮 104 Label: Button 105.
+01/12/2026 16:43:34(226): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 145 Usage: 106 Button: 按钮 105 Label: Button 106.
+01/12/2026 16:43:34(226): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 146 Usage: 107 Button: 按钮 106 Label: Button 107.
+01/12/2026 16:43:34(227): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 147 Usage: 108 Button: 按钮 107 Label: Button 108.
+01/12/2026 16:43:34(227): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 148 Usage: 109 Button: 按钮 108 Label: Button 109.
+01/12/2026 16:43:34(227): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 149 Usage: 110 Button: 按钮 109 Label: Button 110.
+01/12/2026 16:43:34(228): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 150 Usage: 111 Button: 按钮 110 Label: Button 111.
+01/12/2026 16:43:34(228): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 151 Usage: 112 Button: 按钮 111 Label: Button 112.
+01/12/2026 16:43:34(228): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 152 Usage: 113 Button: 按钮 112 Label: Button 113.
+01/12/2026 16:43:34(229): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 153 Usage: 114 Button: 按钮 113 Label: Button 114.
+01/12/2026 16:43:34(229): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 154 Usage: 115 Button: 按钮 114 Label: Button 115.
+01/12/2026 16:43:34(229): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 155 Usage: 116 Button: 按钮 115 Label: Button 116.
+01/12/2026 16:43:34(229): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 156 Usage: 117 Button: 按钮 116 Label: Button 117.
+01/12/2026 16:43:34(230): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 157 Usage: 118 Button: 按钮 117 Label: Button 118.
+01/12/2026 16:43:34(230): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 158 Usage: 119 Button: 按钮 118 Label: Button 119.
+01/12/2026 16:43:34(230): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 159 Usage: 120 Button: 按钮 119 Label: Button 120.
+01/12/2026 16:43:34(231): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 160 Usage: 121 Button: 按钮 120 Label: Button 121.
+01/12/2026 16:43:34(231): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 161 Usage: 122 Button: 按钮 121 Label: Button 122.
+01/12/2026 16:43:34(231): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 162 Usage: 123 Button: 按钮 122 Label: Button 123.
+01/12/2026 16:43:34(232): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 163 Usage: 124 Button: 按钮 123 Label: Button 124.
+01/12/2026 16:43:34(232): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 164 Usage: 125 Button: 按钮 124 Label: Button 125.
+01/12/2026 16:43:34(232): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 165 Usage: 126 Button: 按钮 125 Label: Button 126.
+01/12/2026 16:43:34(233): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 166 Usage: 127 Button: 按钮 126 Label: Button 127.
+01/12/2026 16:43:34(233): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: 0 Offset: 167 Usage: 128 Button: 按钮 127 Label: Button 128.
+01/12/2026 16:43:34(233): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: Position Offset: 0 Usage: 51 Button: X 旋转 Label: Light Sensor 1.
+01/12/2026 16:43:34(234): Joystick.LogInputAdded(): Added WINWING MCDU-32-CAPTAIN Aspect: Position Offset: 4 Usage: 52 Button: Y 旋转 Label: Light Sensor 2.
+01/12/2026 16:43:34(769): <Connect>d__27.MoveNext(): Found attached DirectInput device: vJoy Device Type: FirstPerson SubType: 259.
+01/12/2026 16:43:34(774): <Connect>d__27.MoveNext(): Adding attached joystick device: vJoy Device Buttons: 8 Axis: 8.
+01/12/2026 16:43:34(776): Joystick.LogInputAdded(): Added vJoy Device Aspect: 257 Offset: 0 Usage: 48 Button: X 轴 Label: Axis X.
+01/12/2026 16:43:34(776): Joystick.LogInputAdded(): Added vJoy Device Aspect: 257 Offset: 4 Usage: 49 Button: Y 轴 Label: Axis Y.
+01/12/2026 16:43:34(777): Joystick.LogInputAdded(): Added vJoy Device Aspect: Position Offset: 8 Usage: 50 Button: Z 轴 Label: Axis Z.
+01/12/2026 16:43:34(777): Joystick.LogInputAdded(): Added vJoy Device Aspect: Position Offset: 12 Usage: 51 Button: X 旋转 Label: Axis RotationX.
+01/12/2026 16:43:34(777): Joystick.LogInputAdded(): Added vJoy Device Aspect: Position Offset: 16 Usage: 52 Button: Y 旋转 Label: Axis RotationY.
+01/12/2026 16:43:34(778): Joystick.LogInputAdded(): Added vJoy Device Aspect: Position Offset: 20 Usage: 53 Button: Z 旋转 Label: Axis RotationZ.
+01/12/2026 16:43:34(778): Joystick.LogInputAdded(): Added vJoy Device Aspect: Position Offset: 24 Usage: 54 Button: 滑块 Label: Axis Slider1.
+01/12/2026 16:43:34(779): Joystick.LogInputAdded(): Added vJoy Device Aspect: Position Offset: 28 Usage: 55 Button: 拨号 Label: Axis Slider2.
+01/12/2026 16:43:34(779): Joystick.LogInputAdded(): Added vJoy Device Aspect: ForceFeedbackTrigger Offset: 240 Usage: 1 Button: 按钮 0 Label: Button 1.
+01/12/2026 16:43:34(780): Joystick.LogInputAdded(): Added vJoy Device Aspect: ForceFeedbackTrigger Offset: 241 Usage: 2 Button: 按钮 1 Label: Button 2.
+01/12/2026 16:43:34(780): Joystick.LogInputAdded(): Added vJoy Device Aspect: ForceFeedbackTrigger Offset: 242 Usage: 3 Button: 按钮 2 Label: Button 3.
+01/12/2026 16:43:34(781): Joystick.LogInputAdded(): Added vJoy Device Aspect: ForceFeedbackTrigger Offset: 243 Usage: 4 Button: 按钮 3 Label: Button 4.
+01/12/2026 16:43:34(781): Joystick.LogInputAdded(): Added vJoy Device Aspect: ForceFeedbackTrigger Offset: 244 Usage: 5 Button: 按钮 4 Label: Button 5.
+01/12/2026 16:43:34(781): Joystick.LogInputAdded(): Added vJoy Device Aspect: ForceFeedbackTrigger Offset: 245 Usage: 6 Button: 按钮 5 Label: Button 6.
+01/12/2026 16:43:34(782): Joystick.LogInputAdded(): Added vJoy Device Aspect: ForceFeedbackTrigger Offset: 246 Usage: 7 Button: 按钮 6 Label: Button 7.
+01/12/2026 16:43:34(782): Joystick.LogInputAdded(): Added vJoy Device Aspect: ForceFeedbackTrigger Offset: 247 Usage: 8 Button: 按钮 7 Label: Button 8.
+01/12/2026 16:43:34(783): <Connect>d__27.MoveNext(): Found attached DirectInput device: FreeJoy v1.7.1 Type: FirstPerson SubType: 259.
+01/12/2026 16:43:34(784): <Connect>d__27.MoveNext(): Adding attached joystick device: FreeJoy v1.7.1 Buttons: 15 Axis: 8.
+01/12/2026 16:43:34(784): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 32 Usage: 1 Button: 按钮 0 Label: Button 1.
+01/12/2026 16:43:34(785): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 33 Usage: 2 Button: 按钮 1 Label: Button 2.
+01/12/2026 16:43:34(785): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 34 Usage: 3 Button: 按钮 2 Label: Button 3.
+01/12/2026 16:43:34(785): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 35 Usage: 4 Button: 按钮 3 Label: Button 4.
+01/12/2026 16:43:34(786): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 36 Usage: 5 Button: 按钮 4 Label: Button 5.
+01/12/2026 16:43:34(786): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 37 Usage: 6 Button: 按钮 5 Label: Button 6.
+01/12/2026 16:43:34(786): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 38 Usage: 7 Button: 按钮 6 Label: Button 7.
+01/12/2026 16:43:34(787): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 39 Usage: 8 Button: 按钮 7 Label: Button 8.
+01/12/2026 16:43:34(787): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 40 Usage: 9 Button: 按钮 8 Label: Button 9.
+01/12/2026 16:43:34(787): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 41 Usage: 10 Button: 按钮 9 Label: Button 10.
+01/12/2026 16:43:34(788): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 42 Usage: 11 Button: 按钮 10 Label: Button 11.
+01/12/2026 16:43:34(788): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 43 Usage: 12 Button: 按钮 11 Label: Button 12.
+01/12/2026 16:43:34(789): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 44 Usage: 13 Button: 按钮 12 Label: Button 13.
+01/12/2026 16:43:34(789): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 45 Usage: 14 Button: 按钮 13 Label: Button 14.
+01/12/2026 16:43:34(790): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: 0 Offset: 46 Usage: 15 Button: 按钮 14 Label: Button 15.
+01/12/2026 16:43:34(790): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: Position Offset: 0 Usage: 54 Button: 滑块 Label: Axis Slider1.
+01/12/2026 16:43:34(791): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: Position Offset: 4 Usage: 54 Button: 滑块 Label: Axis Slider1.
+01/12/2026 16:43:34(791): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: Position Offset: 8 Usage: 53 Button: Z 旋转 Label: Axis RotationZ.
+01/12/2026 16:43:34(791): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: Position Offset: 12 Usage: 52 Button: Y 旋转 Label: Axis RotationY.
+01/12/2026 16:43:34(791): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: Position Offset: 16 Usage: 51 Button: X 旋转 Label: Axis RotationX.
+01/12/2026 16:43:34(792): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: Position Offset: 20 Usage: 50 Button: Z 轴 Label: Axis Z.
+01/12/2026 16:43:34(792): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: Position Offset: 24 Usage: 49 Button: Y 轴 Label: Axis Y.
+01/12/2026 16:43:34(792): Joystick.LogInputAdded(): Added FreeJoy v1.7.1 Aspect: Position Offset: 28 Usage: 48 Button: X 轴 Label: Axis X.
+01/12/2026 16:43:34(793): <Connect>d__27.MoveNext(): Found attached DirectInput device: WINWING URSA MINOR 32 Throttle Metal L Type: FirstPerson SubType: 259.
+01/12/2026 16:43:34(795): WinwingAirbusThrottle..ctor(): WinwingAirbusThrottle - New WinwingAirbusThrottle ProductId=B920
+01/12/2026 16:43:34(798): <Connect>d__27.MoveNext(): Adding attached joystick device: WINWING URSA MINOR 32 Throttle Metal L Buttons: 42 Axis: 8.
+01/12/2026 16:43:34(799): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 76 Usage: 1 Button: 按钮 0 Label: ENGINE MASTER1 ON.
+01/12/2026 16:43:34(799): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 77 Usage: 2 Button: 按钮 1 Label: ENGINE MASTER1 OFF.
+01/12/2026 16:43:34(799): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 78 Usage: 3 Button: 按钮 2 Label: ENGINE MASTER2 ON.
+01/12/2026 16:43:34(800): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 79 Usage: 4 Button: 按钮 3 Label: ENGINE MASTER2 OFF.
+01/12/2026 16:43:34(800): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 80 Usage: 5 Button: 按钮 4 Label: ENGINE FIRE1 Button.
+01/12/2026 16:43:34(800): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 81 Usage: 6 Button: 按钮 5 Label: ENGINE FIRE2 Button.
+01/12/2026 16:43:34(801): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 82 Usage: 7 Button: 按钮 6 Label: ENGINE CRANK MODE.
+01/12/2026 16:43:34(801): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 83 Usage: 8 Button: 按钮 7 Label: ENGINE NORM MODE.
+01/12/2026 16:43:34(801): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 84 Usage: 9 Button: 按钮 8 Label: ENGINE IGN MODE.
+01/12/2026 16:43:34(802): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 85 Usage: 10 Button: 按钮 9 Label: THROTTLE 1 A/THR Button.
+01/12/2026 16:43:34(802): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 86 Usage: 11 Button: 按钮 10 Label: THROTTLE 2 A/THR Button.
+01/12/2026 16:43:34(803): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 87 Usage: 12 Button: 按钮 11 Label: THROTTLE 1 TOGA.
+01/12/2026 16:43:34(803): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 88 Usage: 13 Button: 按钮 12 Label: THROTTLE 1 FLEX.
+01/12/2026 16:43:34(803): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 89 Usage: 14 Button: 按钮 13 Label: THROTTLE 1 CL.
+01/12/2026 16:43:34(804): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 90 Usage: 15 Button: 按钮 14 Label: THROTTLE 1 IDLE.
+01/12/2026 16:43:34(804): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 91 Usage: 16 Button: 按钮 15 Label: THROTTLE 1 REV IDLE.
+01/12/2026 16:43:34(804): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 92 Usage: 17 Button: 按钮 16 Label: THROTTLE 1 FULL REV.
+01/12/2026 16:43:34(804): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 93 Usage: 18 Button: 按钮 17 Label: THROTTLE 2 TOGA.
+01/12/2026 16:43:34(804): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 94 Usage: 19 Button: 按钮 18 Label: THROTTLE 2 FLEX.
+01/12/2026 16:43:34(805): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 95 Usage: 20 Button: 按钮 19 Label: THROTTLE 2 CL.
+01/12/2026 16:43:34(806): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 96 Usage: 21 Button: 按钮 20 Label: THROTTLE 2 IDLE.
+01/12/2026 16:43:34(806): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 97 Usage: 22 Button: 按钮 21 Label: THROTTLE 2 REV IDLE.
+01/12/2026 16:43:34(806): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 98 Usage: 23 Button: 按钮 22 Label: THROTTLE 2 FULL REV.
+01/12/2026 16:43:34(806): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 99 Usage: 24 Button: 按钮 23 Label: ENGINE MODE BUTTON.
+01/12/2026 16:43:34(807): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 100 Usage: 25 Button: 按钮 24 Label: TRIM RESET BUTTON.
+01/12/2026 16:43:34(808): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 101 Usage: 26 Button: 按钮 25 Label: TRIM NOSE L.
+01/12/2026 16:43:34(808): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 102 Usage: 27 Button: 按钮 26 Label: TRIM NOSE NEUTRAL.
+01/12/2026 16:43:34(808): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 103 Usage: 28 Button: 按钮 27 Label: TRIM NOSE R.
+01/12/2026 16:43:34(808): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 104 Usage: 29 Button: 按钮 28 Label: PARKING BRK OFF.
+01/12/2026 16:43:34(809): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 105 Usage: 30 Button: 按钮 29 Label: PARKING BRK ON.
+01/12/2026 16:43:34(809): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 106 Usage: 31 Button: 按钮 30 Label: FLAPS FULL.
+01/12/2026 16:43:34(809): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 107 Usage: 32 Button: 按钮 31 Label: FLAPS 3.
+01/12/2026 16:43:34(810): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 108 Usage: 33 Button: 按钮 32 Label: FLAPS 2.
+01/12/2026 16:43:34(810): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 109 Usage: 34 Button: 按钮 33 Label: FLAPS 1.
+01/12/2026 16:43:34(810): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 110 Usage: 35 Button: 按钮 34 Label: FLAPS 0.
+01/12/2026 16:43:34(812): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 111 Usage: 36 Button: 按钮 35 Label: SPOILERS FULL.
+01/12/2026 16:43:34(812): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 112 Usage: 37 Button: 按钮 36 Label: SPOILERS HALF.
+01/12/2026 16:43:34(812): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 113 Usage: 38 Button: 按钮 37 Label: SPOILERS RET.
+01/12/2026 16:43:34(812): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 114 Usage: 39 Button: 按钮 38 Label: SPOILERS ARMED.
+01/12/2026 16:43:34(812): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 115 Usage: 40 Button: 按钮 39 Label: THROTTLE 1 REVERSE LEVER.
+01/12/2026 16:43:34(813): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 116 Usage: 41 Button: 按钮 40 Label: THROTTLE 2 REVERSE LEVER.
+01/12/2026 16:43:34(813): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: 0 Offset: 117 Usage: 42 Button: 按钮 41 Label: Button 42.
+01/12/2026 16:43:34(813): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: Position Offset: 0 Usage: 48 Button: X 轴 Label: Axis X.
+01/12/2026 16:43:34(814): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: Position Offset: 4 Usage: 49 Button: Y 轴 Label: Axis Y.
+01/12/2026 16:43:34(814): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: Position Offset: 8 Usage: 50 Button: Z 轴 Label: Axis Z.
+01/12/2026 16:43:34(814): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: Position Offset: 12 Usage: 51 Button: X 旋转 Label: Axis RotationX.
+01/12/2026 16:43:34(815): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: Position Offset: 16 Usage: 52 Button: Y 旋转 Label: Axis RotationY.
+01/12/2026 16:43:34(815): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: Position Offset: 20 Usage: 53 Button: Z 旋转 Label: Axis RotationZ.
+01/12/2026 16:43:34(815): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: Position Offset: 24 Usage: 54 Button: 滑块 Label: SLIDER SPOILERS.
+01/12/2026 16:43:34(816): Joystick.LogInputAdded(): Added WINWING URSA MINOR 32 Throttle Metal L Aspect: Position Offset: 28 Usage: 55 Button: 拨号 Label: SLIDER FLAPS.
+01/12/2026 16:43:34(821): <Connect>d__27.MoveNext(): Found attached DirectInput device: WINWING AGP Type: Supplemental SubType: 258.
+01/12/2026 16:43:34(823): <Connect>d__27.MoveNext(): Adding attached joystick device: WINWING AGP Buttons: 128 Axis: 1.
+01/12/2026 16:43:34(824): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 48 Usage: 1 Button: 按钮 0 Label: Button 1.
+01/12/2026 16:43:34(825): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 49 Usage: 2 Button: 按钮 1 Label: Button 2.
+01/12/2026 16:43:34(825): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 50 Usage: 3 Button: 按钮 2 Label: Button 3.
+01/12/2026 16:43:34(825): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 51 Usage: 4 Button: 按钮 3 Label: Button 4.
+01/12/2026 16:43:34(825): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 52 Usage: 5 Button: 按钮 4 Label: Button 5.
+01/12/2026 16:43:34(825): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 53 Usage: 6 Button: 按钮 5 Label: Button 6.
+01/12/2026 16:43:34(827): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 54 Usage: 7 Button: 按钮 6 Label: Button 7.
+01/12/2026 16:43:34(902): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 55 Usage: 8 Button: 按钮 7 Label: Button 8.
+01/12/2026 16:43:34(902): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 70 Usage: 23 Button: 按钮 22 Label: Button 23.
+01/12/2026 16:43:34(903): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 71 Usage: 24 Button: 按钮 23 Label: Button 24.
+01/12/2026 16:43:34(903): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 72 Usage: 25 Button: 按钮 24 Label: Button 25.
+01/12/2026 16:43:34(903): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 73 Usage: 26 Button: 按钮 25 Label: Button 26.
+01/12/2026 16:43:34(903): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 60 Usage: 13 Button: 按钮 12 Label: Button 13.
+01/12/2026 16:43:34(903): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 61 Usage: 14 Button: 按钮 13 Label: Button 14.
+01/12/2026 16:43:34(903): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 76 Usage: 29 Button: 按钮 28 Label: Button 29.
+01/12/2026 16:43:34(903): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 63 Usage: 16 Button: 按钮 15 Label: Button 16.
+01/12/2026 16:43:34(903): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 64 Usage: 17 Button: 按钮 16 Label: Button 17.
+01/12/2026 16:43:34(904): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 65 Usage: 18 Button: 按钮 17 Label: Button 18.
+01/12/2026 16:43:34(904): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 66 Usage: 19 Button: 按钮 18 Label: Button 19.
+01/12/2026 16:43:34(904): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 67 Usage: 20 Button: 按钮 19 Label: Button 20.
+01/12/2026 16:43:34(904): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 68 Usage: 21 Button: 按钮 20 Label: Button 21.
+01/12/2026 16:43:34(904): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 69 Usage: 22 Button: 按钮 21 Label: Button 22.
+01/12/2026 16:43:34(904): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 56 Usage: 9 Button: 按钮 8 Label: Button 9.
+01/12/2026 16:43:34(904): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 57 Usage: 10 Button: 按钮 9 Label: Button 10.
+01/12/2026 16:43:34(904): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 58 Usage: 11 Button: 按钮 10 Label: Button 11.
+01/12/2026 16:43:34(904): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 59 Usage: 12 Button: 按钮 11 Label: Button 12.
+01/12/2026 16:43:34(905): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 74 Usage: 27 Button: 按钮 26 Label: Button 27.
+01/12/2026 16:43:34(905): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 62 Usage: 15 Button: 按钮 14 Label: Button 15.
+01/12/2026 16:43:34(905): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 75 Usage: 28 Button: 按钮 27 Label: Button 28.
+01/12/2026 16:43:34(905): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 77 Usage: 30 Button: 按钮 29 Label: Button 30.
+01/12/2026 16:43:34(905): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 78 Usage: 31 Button: 按钮 30 Label: Button 31.
+01/12/2026 16:43:34(905): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 79 Usage: 32 Button: 按钮 31 Label: Button 32.
+01/12/2026 16:43:34(905): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 80 Usage: 33 Button: 按钮 32 Label: Button 33.
+01/12/2026 16:43:34(905): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 81 Usage: 34 Button: 按钮 33 Label: Button 34.
+01/12/2026 16:43:34(905): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 82 Usage: 35 Button: 按钮 34 Label: Button 35.
+01/12/2026 16:43:34(905): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 83 Usage: 36 Button: 按钮 35 Label: Button 36.
+01/12/2026 16:43:34(905): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 84 Usage: 37 Button: 按钮 36 Label: Button 37.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 85 Usage: 38 Button: 按钮 37 Label: Button 38.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 86 Usage: 39 Button: 按钮 38 Label: Button 39.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 87 Usage: 40 Button: 按钮 39 Label: Button 40.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 88 Usage: 41 Button: 按钮 40 Label: Button 41.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 89 Usage: 42 Button: 按钮 41 Label: Button 42.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 90 Usage: 43 Button: 按钮 42 Label: Button 43.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 91 Usage: 44 Button: 按钮 43 Label: Button 44.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 92 Usage: 45 Button: 按钮 44 Label: Button 45.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 93 Usage: 46 Button: 按钮 45 Label: Button 46.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 94 Usage: 47 Button: 按钮 46 Label: Button 47.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 95 Usage: 48 Button: 按钮 47 Label: Button 48.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 96 Usage: 49 Button: 按钮 48 Label: Button 49.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 97 Usage: 50 Button: 按钮 49 Label: Button 50.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 98 Usage: 51 Button: 按钮 50 Label: Button 51.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 99 Usage: 52 Button: 按钮 51 Label: Button 52.
+01/12/2026 16:43:34(906): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 100 Usage: 53 Button: 按钮 52 Label: Button 53.
+01/12/2026 16:43:34(907): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 101 Usage: 54 Button: 按钮 53 Label: Button 54.
+01/12/2026 16:43:34(907): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 102 Usage: 55 Button: 按钮 54 Label: Button 55.
+01/12/2026 16:43:34(907): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 103 Usage: 56 Button: 按钮 55 Label: Button 56.
+01/12/2026 16:43:34(907): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 104 Usage: 57 Button: 按钮 56 Label: Button 57.
+01/12/2026 16:43:34(907): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 105 Usage: 58 Button: 按钮 57 Label: Button 58.
+01/12/2026 16:43:34(908): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 106 Usage: 59 Button: 按钮 58 Label: Button 59.
+01/12/2026 16:43:34(908): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 107 Usage: 60 Button: 按钮 59 Label: Button 60.
+01/12/2026 16:43:34(908): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 108 Usage: 61 Button: 按钮 60 Label: Button 61.
+01/12/2026 16:43:34(908): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 109 Usage: 62 Button: 按钮 61 Label: Button 62.
+01/12/2026 16:43:34(908): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 110 Usage: 63 Button: 按钮 62 Label: Button 63.
+01/12/2026 16:43:34(908): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 125 Usage: 78 Button: 按钮 77 Label: Button 78.
+01/12/2026 16:43:34(908): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 112 Usage: 65 Button: 按钮 64 Label: Button 65.
+01/12/2026 16:43:34(908): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 127 Usage: 80 Button: 按钮 79 Label: Button 80.
+01/12/2026 16:43:34(909): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 128 Usage: 81 Button: 按钮 80 Label: Button 81.
+01/12/2026 16:43:34(909): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 115 Usage: 68 Button: 按钮 67 Label: Button 68.
+01/12/2026 16:43:34(909): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 116 Usage: 69 Button: 按钮 68 Label: Button 69.
+01/12/2026 16:43:34(909): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 117 Usage: 70 Button: 按钮 69 Label: Button 70.
+01/12/2026 16:43:34(909): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 118 Usage: 71 Button: 按钮 70 Label: Button 71.
+01/12/2026 16:43:34(909): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 119 Usage: 72 Button: 按钮 71 Label: Button 72.
+01/12/2026 16:43:34(909): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 120 Usage: 73 Button: 按钮 72 Label: Button 73.
+01/12/2026 16:43:34(909): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 121 Usage: 74 Button: 按钮 73 Label: Button 74.
+01/12/2026 16:43:34(909): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 122 Usage: 75 Button: 按钮 74 Label: Button 75.
+01/12/2026 16:43:34(910): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 123 Usage: 76 Button: 按钮 75 Label: Button 76.
+01/12/2026 16:43:34(910): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 124 Usage: 77 Button: 按钮 76 Label: Button 77.
+01/12/2026 16:43:34(910): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 111 Usage: 64 Button: 按钮 63 Label: Button 64.
+01/12/2026 16:43:34(910): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 126 Usage: 79 Button: 按钮 78 Label: Button 79.
+01/12/2026 16:43:34(910): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 113 Usage: 66 Button: 按钮 65 Label: Button 66.
+01/12/2026 16:43:34(910): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 114 Usage: 67 Button: 按钮 66 Label: Button 67.
+01/12/2026 16:43:34(910): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 129 Usage: 82 Button: 按钮 81 Label: Button 82.
+01/12/2026 16:43:34(910): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 130 Usage: 83 Button: 按钮 82 Label: Button 83.
+01/12/2026 16:43:34(910): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 131 Usage: 84 Button: 按钮 83 Label: Button 84.
+01/12/2026 16:43:34(910): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 132 Usage: 85 Button: 按钮 84 Label: Button 85.
+01/12/2026 16:43:34(910): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 133 Usage: 86 Button: 按钮 85 Label: Button 86.
+01/12/2026 16:43:34(911): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 134 Usage: 87 Button: 按钮 86 Label: Button 87.
+01/12/2026 16:43:34(911): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 135 Usage: 88 Button: 按钮 87 Label: Button 88.
+01/12/2026 16:43:34(911): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 136 Usage: 89 Button: 按钮 88 Label: Button 89.
+01/12/2026 16:43:34(914): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 137 Usage: 90 Button: 按钮 89 Label: Button 90.
+01/12/2026 16:43:34(914): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 138 Usage: 91 Button: 按钮 90 Label: Button 91.
+01/12/2026 16:43:34(914): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 139 Usage: 92 Button: 按钮 91 Label: Button 92.
+01/12/2026 16:43:34(914): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 140 Usage: 93 Button: 按钮 92 Label: Button 93.
+01/12/2026 16:43:34(914): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 141 Usage: 94 Button: 按钮 93 Label: Button 94.
+01/12/2026 16:43:34(914): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 142 Usage: 95 Button: 按钮 94 Label: Button 95.
+01/12/2026 16:43:34(914): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 143 Usage: 96 Button: 按钮 95 Label: Button 96.
+01/12/2026 16:43:34(915): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 144 Usage: 97 Button: 按钮 96 Label: Button 97.
+01/12/2026 16:43:34(915): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 145 Usage: 98 Button: 按钮 97 Label: Button 98.
+01/12/2026 16:43:34(915): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 146 Usage: 99 Button: 按钮 98 Label: Button 99.
+01/12/2026 16:43:34(915): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 147 Usage: 100 Button: 按钮 99 Label: Button 100.
+01/12/2026 16:43:34(915): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 148 Usage: 101 Button: 按钮 100 Label: Button 101.
+01/12/2026 16:43:34(915): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 149 Usage: 102 Button: 按钮 101 Label: Button 102.
+01/12/2026 16:43:34(915): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 150 Usage: 103 Button: 按钮 102 Label: Button 103.
+01/12/2026 16:43:34(915): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 151 Usage: 104 Button: 按钮 103 Label: Button 104.
+01/12/2026 16:43:34(915): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 152 Usage: 105 Button: 按钮 104 Label: Button 105.
+01/12/2026 16:43:34(915): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 153 Usage: 106 Button: 按钮 105 Label: Button 106.
+01/12/2026 16:43:34(915): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 154 Usage: 107 Button: 按钮 106 Label: Button 107.
+01/12/2026 16:43:34(915): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 155 Usage: 108 Button: 按钮 107 Label: Button 108.
+01/12/2026 16:43:34(916): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 156 Usage: 109 Button: 按钮 108 Label: Button 109.
+01/12/2026 16:43:34(916): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 157 Usage: 110 Button: 按钮 109 Label: Button 110.
+01/12/2026 16:43:34(916): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 158 Usage: 111 Button: 按钮 110 Label: Button 111.
+01/12/2026 16:43:34(916): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 159 Usage: 112 Button: 按钮 111 Label: Button 112.
+01/12/2026 16:43:34(916): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 160 Usage: 113 Button: 按钮 112 Label: Button 113.
+01/12/2026 16:43:34(916): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 161 Usage: 114 Button: 按钮 113 Label: Button 114.
+01/12/2026 16:43:34(916): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 162 Usage: 115 Button: 按钮 114 Label: Button 115.
+01/12/2026 16:43:34(916): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 163 Usage: 116 Button: 按钮 115 Label: Button 116.
+01/12/2026 16:43:34(916): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 164 Usage: 117 Button: 按钮 116 Label: Button 117.
+01/12/2026 16:43:34(916): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 165 Usage: 118 Button: 按钮 117 Label: Button 118.
+01/12/2026 16:43:34(916): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 166 Usage: 119 Button: 按钮 118 Label: Button 119.
+01/12/2026 16:43:34(916): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 167 Usage: 120 Button: 按钮 119 Label: Button 120.
+01/12/2026 16:43:34(917): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 168 Usage: 121 Button: 按钮 120 Label: Button 121.
+01/12/2026 16:43:34(917): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 169 Usage: 122 Button: 按钮 121 Label: Button 122.
+01/12/2026 16:43:34(917): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 170 Usage: 123 Button: 按钮 122 Label: Button 123.
+01/12/2026 16:43:34(917): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 171 Usage: 124 Button: 按钮 123 Label: Button 124.
+01/12/2026 16:43:34(917): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 172 Usage: 125 Button: 按钮 124 Label: Button 125.
+01/12/2026 16:43:34(917): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 173 Usage: 126 Button: 按钮 125 Label: Button 126.
+01/12/2026 16:43:34(917): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 174 Usage: 127 Button: 按钮 126 Label: Button 127.
+01/12/2026 16:43:34(917): Joystick.LogInputAdded(): Added WINWING AGP Aspect: 0 Offset: 175 Usage: 128 Button: 按钮 127 Label: Button 128.
+01/12/2026 16:43:34(917): Joystick.LogInputAdded(): Added WINWING AGP Aspect: Position Offset: 0 Usage: 51 Button: X 旋转 Label: Axis RotationX.
+01/12/2026 16:43:34(918): <Connect>d__27.MoveNext(): Found attached DirectInput device: F16 MFD 2 Type: Supplemental SubType: 258.
+01/12/2026 16:43:34(918): <Connect>d__27.MoveNext(): Ignore attached joystick device: F16 MFD 2.
+01/12/2026 16:43:34(918): <Connect>d__27.MoveNext(): Found attached DirectInput device: WINWING SKYWALKER Metal Rudder Pedals Type: Supplemental SubType: 258.
+01/12/2026 16:43:34(918): <Connect>d__27.MoveNext(): Ignore attached joystick device: WINWING SKYWALKER Metal Rudder Pedals.
+01/12/2026 16:43:34(918): <Connect>d__27.MoveNext(): Found attached DirectInput device: WINWING ICP Type: Joystick SubType: 257.
+01/12/2026 16:43:34(918): <Connect>d__27.MoveNext(): Ignore attached joystick device: WINWING ICP.
+01/12/2026 16:43:34(918): <Connect>d__27.MoveNext(): Found attached DirectInput device: WINWING FCU-32 + EFIS-32L + EFIS-32R Type: Joystick SubType: 257.
+01/12/2026 16:43:35(86): <Connect>d__27.MoveNext(): Adding attached joystick device: WINWING FCU-32 + EFIS-32L + EFIS-32R Buttons: 128 Axis: 6.
+01/12/2026 16:43:35(88): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 1 Axis: Button 1 Label: MACH Button.
+01/12/2026 16:43:35(88): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 2 Axis: Button 2 Label: LOC Button.
+01/12/2026 16:43:35(88): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 3 Axis: Button 3 Label: TRK Button.
+01/12/2026 16:43:35(88): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 4 Axis: Button 4 Label: AP1 Button.
+01/12/2026 16:43:35(89): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 5 Axis: Button 5 Label: AP2 Button.
+01/12/2026 16:43:35(89): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 6 Axis: Button 6 Label: A/THR Button.
+01/12/2026 16:43:35(89): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 7 Axis: Button 7 Label: EXPED Button.
+01/12/2026 16:43:35(90): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 8 Axis: Button 8 Label: METRIC Button.
+01/12/2026 16:43:35(90): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 9 Axis: Button 9 Label: APPR Button.
+01/12/2026 16:43:35(91): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 10 Axis: Button 10 Label: SPD DEC.
+01/12/2026 16:43:35(91): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 11 Axis: Button 11 Label: SPD INC.
+01/12/2026 16:43:35(91): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 12 Axis: Button 12 Label: SPD PUSH.
+01/12/2026 16:43:35(91): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 13 Axis: Button 13 Label: SPD PULL.
+01/12/2026 16:43:35(91): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 14 Axis: Button 14 Label: HDG DEC.
+01/12/2026 16:43:35(92): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 15 Axis: Button 15 Label: HDG INC.
+01/12/2026 16:43:35(92): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 16 Axis: Button 16 Label: HDG PUSH.
+01/12/2026 16:43:35(92): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 17 Axis: Button 17 Label: HDG PULL.
+01/12/2026 16:43:35(93): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 18 Axis: Button 18 Label: ALT DEC.
+01/12/2026 16:43:35(93): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 19 Axis: Button 19 Label: ALT INC.
+01/12/2026 16:43:35(93): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 20 Axis: Button 20 Label: ALT PUSH.
+01/12/2026 16:43:35(93): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 21 Axis: Button 21 Label: ALT PULL.
+01/12/2026 16:43:35(94): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 22 Axis: Button 22 Label: VS DEC.
+01/12/2026 16:43:35(94): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 23 Axis: Button 23 Label: VS INC.
+01/12/2026 16:43:35(94): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 24 Axis: Button 24 Label: VS PUSH.
+01/12/2026 16:43:35(94): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 25 Axis: Button 25 Label: VS PULL.
+01/12/2026 16:43:35(95): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 26 Axis: Button 26 Label: ALT 100.
+01/12/2026 16:43:35(95): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 27 Axis: Button 27 Label: ALT 1000.
+01/12/2026 16:43:35(95): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 28 Axis: Button 28 Label: FD Button.
+01/12/2026 16:43:35(96): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 29 Axis: Button 29 Label: T.O CONFIG Button.
+01/12/2026 16:43:35(96): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 33 Axis: Button 33 Label: FD Left Button.
+01/12/2026 16:43:35(96): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 34 Axis: Button 34 Label: LS Left Button.
+01/12/2026 16:43:35(96): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 35 Axis: Button 35 Label: CSTR Left Button.
+01/12/2026 16:43:35(96): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 36 Axis: Button 36 Label: WPT Left Button.
+01/12/2026 16:43:35(96): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 37 Axis: Button 37 Label: VORD Left Button.
+01/12/2026 16:43:35(97): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 38 Axis: Button 38 Label: NDB Left Button.
+01/12/2026 16:43:35(97): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 39 Axis: Button 39 Label: ARPT Left Button.
+01/12/2026 16:43:35(97): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 40 Axis: Button 40 Label: BARO Left PUSH.
+01/12/2026 16:43:35(98): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 41 Axis: Button 41 Label: BARO Left PULL.
+01/12/2026 16:43:35(98): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 42 Axis: Button 42 Label: BARO Left DEC.
+01/12/2026 16:43:35(98): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 43 Axis: Button 43 Label: BARO Left INC.
+01/12/2026 16:43:35(98): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 44 Axis: Button 44 Label: inHg Left.
+01/12/2026 16:43:35(98): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 45 Axis: Button 45 Label: hPa Left.
+01/12/2026 16:43:35(99): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 46 Axis: Button 46 Label: ND LS Left.
+01/12/2026 16:43:35(99): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 47 Axis: Button 47 Label: ND VOR Left.
+01/12/2026 16:43:35(100): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 48 Axis: Button 48 Label: ND NAV Left.
+01/12/2026 16:43:35(100): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 49 Axis: Button 49 Label: ND ARC Left.
+01/12/2026 16:43:35(100): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 50 Axis: Button 50 Label: ND PLAN Left.
+01/12/2026 16:43:35(100): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 51 Axis: Button 51 Label: RANGE 10 Left.
+01/12/2026 16:43:35(101): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 52 Axis: Button 52 Label: RANGE 20 Left.
+01/12/2026 16:43:35(101): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 53 Axis: Button 53 Label: RANGE 40 Left.
+01/12/2026 16:43:35(101): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 54 Axis: Button 54 Label: RANGE 80 Left.
+01/12/2026 16:43:35(101): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 55 Axis: Button 55 Label: RANGE 160 Left.
+01/12/2026 16:43:35(101): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 56 Axis: Button 56 Label: RANGE 320 Left.
+01/12/2026 16:43:35(101): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 57 Axis: Button 57 Label: NAV1 ADF Left.
+01/12/2026 16:43:35(102): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 58 Axis: Button 58 Label: NAV1 OFF Left.
+01/12/2026 16:43:35(103): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 59 Axis: Button 59 Label: NAV1 VOR Left.
+01/12/2026 16:43:35(103): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 60 Axis: Button 60 Label: NAV2 ADF Left.
+01/12/2026 16:43:35(103): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 61 Axis: Button 61 Label: NAV2 OFF Left.
+01/12/2026 16:43:35(103): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 62 Axis: Button 62 Label: NAV2 VOR Left.
+01/12/2026 16:43:35(104): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 65 Axis: Button 65 Label: FD Right Button.
+01/12/2026 16:43:35(104): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 66 Axis: Button 66 Label: LS Right Button.
+01/12/2026 16:43:35(104): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 67 Axis: Button 67 Label: CSTR Right Button.
+01/12/2026 16:43:35(104): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 68 Axis: Button 68 Label: WPT Right Button.
+01/12/2026 16:43:35(105): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 69 Axis: Button 69 Label: VORD Right Button.
+01/12/2026 16:43:35(105): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 70 Axis: Button 70 Label: NDB Right Button.
+01/12/2026 16:43:35(106): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 71 Axis: Button 71 Label: ARPT Right Button.
+01/12/2026 16:43:35(106): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 72 Axis: Button 72 Label: BARO Right PUSH.
+01/12/2026 16:43:35(106): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 73 Axis: Button 73 Label: BARO Right PULL.
+01/12/2026 16:43:35(106): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 74 Axis: Button 74 Label: BARO Right DEC.
+01/12/2026 16:43:35(106): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 75 Axis: Button 75 Label: BARO Right INC.
+01/12/2026 16:43:35(107): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 76 Axis: Button 76 Label: inHg Right.
+01/12/2026 16:43:35(107): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 77 Axis: Button 77 Label: hPa Right.
+01/12/2026 16:43:35(107): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 78 Axis: Button 78 Label: ND LS Right.
+01/12/2026 16:43:35(108): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 79 Axis: Button 79 Label: ND VOR Right.
+01/12/2026 16:43:35(108): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 80 Axis: Button 80 Label: ND NAV Right.
+01/12/2026 16:43:35(108): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 81 Axis: Button 81 Label: ND ARC Right.
+01/12/2026 16:43:35(108): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 82 Axis: Button 82 Label: ND PLAN Right.
+01/12/2026 16:43:35(109): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 83 Axis: Button 83 Label: RANGE 10 Right.
+01/12/2026 16:43:35(109): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 84 Axis: Button 84 Label: RANGE 20 Right.
+01/12/2026 16:43:35(109): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 85 Axis: Button 85 Label: RANGE 40 Right.
+01/12/2026 16:43:35(109): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 86 Axis: Button 86 Label: RANGE 80 Right.
+01/12/2026 16:43:35(110): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 87 Axis: Button 87 Label: RANGE 160 Right.
+01/12/2026 16:43:35(110): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 88 Axis: Button 88 Label: RANGE 320 Right.
+01/12/2026 16:43:35(110): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 89 Axis: Button 89 Label: NAV1 VOR Right.
+01/12/2026 16:43:35(110): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 90 Axis: Button 90 Label: NAV1 OFF Right.
+01/12/2026 16:43:35(111): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 91 Axis: Button 91 Label: NAV1 ADF Right.
+01/12/2026 16:43:35(111): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 92 Axis: Button 92 Label: NAV2 VOR Right.
+01/12/2026 16:43:35(111): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 93 Axis: Button 93 Label: NAV2 OFF Right.
+01/12/2026 16:43:35(111): WinwingFcu.EnumerateDevices(): Added WINWING FCU Id: 94 Axis: Button 94 Label: NAV2 ADF Right.
+01/12/2026 16:43:35(126): <Connect>d__27.MoveNext(): Found attached DirectInput device: FFB Master HID(3211) Type: FirstPerson SubType: 259.
+01/12/2026 16:43:35(129): <Connect>d__27.MoveNext(): Adding attached joystick device: FFB Master HID(3211) Buttons: 64 Axis: 8.
+01/12/2026 16:43:35(131): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 252 Usage: 1 Button: 按钮 0 Label: Button 1.
+01/12/2026 16:43:35(132): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 253 Usage: 2 Button: 按钮 1 Label: Button 2.
+01/12/2026 16:43:35(132): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 254 Usage: 3 Button: 按钮 2 Label: Button 3.
+01/12/2026 16:43:35(132): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 255 Usage: 4 Button: 按钮 3 Label: Button 4.
+01/12/2026 16:43:35(133): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 256 Usage: 5 Button: 按钮 4 Label: Button 5.
+01/12/2026 16:43:35(133): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 257 Usage: 6 Button: 按钮 5 Label: Button 6.
+01/12/2026 16:43:35(133): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 258 Usage: 7 Button: 按钮 6 Label: Button 7.
+01/12/2026 16:43:35(133): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 259 Usage: 8 Button: 按钮 7 Label: Button 8.
+01/12/2026 16:43:35(134): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 260 Usage: 9 Button: 按钮 8 Label: Button 9.
+01/12/2026 16:43:35(134): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 261 Usage: 10 Button: 按钮 9 Label: Button 10.
+01/12/2026 16:43:35(134): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 262 Usage: 11 Button: 按钮 10 Label: Button 11.
+01/12/2026 16:43:35(135): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 263 Usage: 12 Button: 按钮 11 Label: Button 12.
+01/12/2026 16:43:35(135): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 264 Usage: 13 Button: 按钮 12 Label: Button 13.
+01/12/2026 16:43:35(135): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 265 Usage: 14 Button: 按钮 13 Label: Button 14.
+01/12/2026 16:43:35(135): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 266 Usage: 15 Button: 按钮 14 Label: Button 15.
+01/12/2026 16:43:35(136): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 267 Usage: 16 Button: 按钮 15 Label: Button 16.
+01/12/2026 16:43:35(136): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 268 Usage: 17 Button: 按钮 16 Label: Button 17.
+01/12/2026 16:43:35(137): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 269 Usage: 18 Button: 按钮 17 Label: Button 18.
+01/12/2026 16:43:35(137): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 270 Usage: 19 Button: 按钮 18 Label: Button 19.
+01/12/2026 16:43:35(137): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 271 Usage: 20 Button: 按钮 19 Label: Button 20.
+01/12/2026 16:43:35(138): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 272 Usage: 21 Button: 按钮 20 Label: Button 21.
+01/12/2026 16:43:35(138): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 273 Usage: 22 Button: 按钮 21 Label: Button 22.
+01/12/2026 16:43:35(139): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 274 Usage: 23 Button: 按钮 22 Label: Button 23.
+01/12/2026 16:43:35(139): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 275 Usage: 24 Button: 按钮 23 Label: Button 24.
+01/12/2026 16:43:35(139): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 276 Usage: 25 Button: 按钮 24 Label: Button 25.
+01/12/2026 16:43:35(139): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 277 Usage: 26 Button: 按钮 25 Label: Button 26.
+01/12/2026 16:43:35(140): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 278 Usage: 27 Button: 按钮 26 Label: Button 27.
+01/12/2026 16:43:35(140): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 279 Usage: 28 Button: 按钮 27 Label: Button 28.
+01/12/2026 16:43:35(140): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 280 Usage: 29 Button: 按钮 28 Label: Button 29.
+01/12/2026 16:43:35(141): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 281 Usage: 30 Button: 按钮 29 Label: Button 30.
+01/12/2026 16:43:35(141): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 282 Usage: 31 Button: 按钮 30 Label: Button 31.
+01/12/2026 16:43:35(141): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 283 Usage: 32 Button: 按钮 31 Label: Button 32.
+01/12/2026 16:43:35(142): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 284 Usage: 33 Button: 按钮 32 Label: Button 33.
+01/12/2026 16:43:35(142): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 285 Usage: 34 Button: 按钮 33 Label: Button 34.
+01/12/2026 16:43:35(142): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 286 Usage: 35 Button: 按钮 34 Label: Button 35.
+01/12/2026 16:43:35(143): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 287 Usage: 36 Button: 按钮 35 Label: Button 36.
+01/12/2026 16:43:35(143): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 288 Usage: 37 Button: 按钮 36 Label: Button 37.
+01/12/2026 16:43:35(143): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 289 Usage: 38 Button: 按钮 37 Label: Button 38.
+01/12/2026 16:43:35(144): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 290 Usage: 39 Button: 按钮 38 Label: Button 39.
+01/12/2026 16:43:35(144): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 291 Usage: 40 Button: 按钮 39 Label: Button 40.
+01/12/2026 16:43:35(144): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 292 Usage: 41 Button: 按钮 40 Label: Button 41.
+01/12/2026 16:43:35(145): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 293 Usage: 42 Button: 按钮 41 Label: Button 42.
+01/12/2026 16:43:35(145): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 294 Usage: 43 Button: 按钮 42 Label: Button 43.
+01/12/2026 16:43:35(145): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 295 Usage: 44 Button: 按钮 43 Label: Button 44.
+01/12/2026 16:43:35(146): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 296 Usage: 45 Button: 按钮 44 Label: Button 45.
+01/12/2026 16:43:35(146): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 297 Usage: 46 Button: 按钮 45 Label: Button 46.
+01/12/2026 16:43:35(146): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 298 Usage: 47 Button: 按钮 46 Label: Button 47.
+01/12/2026 16:43:35(147): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 299 Usage: 48 Button: 按钮 47 Label: Button 48.
+01/12/2026 16:43:35(147): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 300 Usage: 49 Button: 按钮 48 Label: Button 49.
+01/12/2026 16:43:35(147): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 301 Usage: 50 Button: 按钮 49 Label: Button 50.
+01/12/2026 16:43:35(148): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 302 Usage: 51 Button: 按钮 50 Label: Button 51.
+01/12/2026 16:43:35(148): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 303 Usage: 52 Button: 按钮 51 Label: Button 52.
+01/12/2026 16:43:35(148): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 304 Usage: 53 Button: 按钮 52 Label: Button 53.
+01/12/2026 16:43:35(148): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 305 Usage: 54 Button: 按钮 53 Label: Button 54.
+01/12/2026 16:43:35(149): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 306 Usage: 55 Button: 按钮 54 Label: Button 55.
+01/12/2026 16:43:35(149): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 307 Usage: 56 Button: 按钮 55 Label: Button 56.
+01/12/2026 16:43:35(150): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 308 Usage: 57 Button: 按钮 56 Label: Button 57.
+01/12/2026 16:43:35(150): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 309 Usage: 58 Button: 按钮 57 Label: Button 58.
+01/12/2026 16:43:35(150): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 310 Usage: 59 Button: 按钮 58 Label: Button 59.
+01/12/2026 16:43:35(151): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 311 Usage: 60 Button: 按钮 59 Label: Button 60.
+01/12/2026 16:43:35(151): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 312 Usage: 61 Button: 按钮 60 Label: Button 61.
+01/12/2026 16:43:35(152): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 313 Usage: 62 Button: 按钮 61 Label: Button 62.
+01/12/2026 16:43:35(152): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 314 Usage: 63 Button: 按钮 62 Label: Button 63.
+01/12/2026 16:43:35(152): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: ForceFeedbackTrigger Offset: 315 Usage: 64 Button: 按钮 63 Label: Button 64.
+01/12/2026 16:43:35(153): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: Position Offset: 0 Usage: 54 Button: 滑块 Label: Axis Slider1.
+01/12/2026 16:43:35(153): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: Position Offset: 4 Usage: 55 Button: 拨号 Label: Axis Slider2.
+01/12/2026 16:43:35(153): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: Position Offset: 8 Usage: 53 Button: Z 旋转 Label: Axis RotationZ.
+01/12/2026 16:43:35(154): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: Position Offset: 12 Usage: 52 Button: Y 旋转 Label: Axis RotationY.
+01/12/2026 16:43:35(154): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: Position Offset: 16 Usage: 51 Button: X 旋转 Label: Axis RotationX.
+01/12/2026 16:43:35(155): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: Position Offset: 20 Usage: 50 Button: Z 轴 Label: Axis Z.
+01/12/2026 16:43:35(155): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: 257 Offset: 24 Usage: 49 Button: Y 轴 Label: Axis Y.
+01/12/2026 16:43:35(155): Joystick.LogInputAdded(): Added FFB Master HID(3211) Aspect: 257 Offset: 28 Usage: 48 Button: X 轴 Label: Axis X.
+01/12/2026 16:43:35(156): <Connect>d__27.MoveNext(): Found attached DirectInput device: MTU Type: Gamepad SubType: 258.
+01/12/2026 16:43:35(156): <Connect>d__27.MoveNext(): Adding attached joystick device: MTU Buttons: 32 Axis: 6.
+01/12/2026 16:43:35(158): Joystick.LogInputAdded(): Added MTU Aspect: Position Offset: 0 Usage: 52 Button: Y 旋转 Label: Axis RotationY.
+01/12/2026 16:43:35(158): Joystick.LogInputAdded(): Added MTU Aspect: Position Offset: 4 Usage: 51 Button: X 旋转 Label: Axis RotationX.
+01/12/2026 16:43:35(158): Joystick.LogInputAdded(): Added MTU Aspect: Position Offset: 8 Usage: 53 Button: Z 旋转 Label: Axis RotationZ.
+01/12/2026 16:43:35(158): Joystick.LogInputAdded(): Added MTU Aspect: Position Offset: 12 Usage: 50 Button: Z 轴 Label: Axis Z.
+01/12/2026 16:43:35(159): Joystick.LogInputAdded(): Added MTU Aspect: Position Offset: 16 Usage: 49 Button: Y 轴 Label: Axis Y.
+01/12/2026 16:43:35(159): Joystick.LogInputAdded(): Added MTU Aspect: Position Offset: 20 Usage: 48 Button: X 轴 Label: Axis X.
+01/12/2026 16:43:35(160): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 24 Usage: 57 Button: 帽状开关 Label: 帽状开关.
+01/12/2026 16:43:35(161): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 28 Usage: 1 Button: 按钮 0 Label: Button 1.
+01/12/2026 16:43:35(161): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 29 Usage: 2 Button: 按钮 1 Label: Button 2.
+01/12/2026 16:43:35(162): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 30 Usage: 3 Button: 按钮 2 Label: Button 3.
+01/12/2026 16:43:35(162): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 31 Usage: 4 Button: 按钮 3 Label: Button 4.
+01/12/2026 16:43:35(162): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 32 Usage: 5 Button: 按钮 4 Label: Button 5.
+01/12/2026 16:43:35(162): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 33 Usage: 6 Button: 按钮 5 Label: Button 6.
+01/12/2026 16:43:35(163): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 34 Usage: 7 Button: 按钮 6 Label: Button 7.
+01/12/2026 16:43:35(164): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 35 Usage: 8 Button: 按钮 7 Label: Button 8.
+01/12/2026 16:43:35(164): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 36 Usage: 9 Button: 按钮 8 Label: Button 9.
+01/12/2026 16:43:35(164): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 37 Usage: 10 Button: 按钮 9 Label: Button 10.
+01/12/2026 16:43:35(165): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 38 Usage: 11 Button: 按钮 10 Label: Button 11.
+01/12/2026 16:43:35(165): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 39 Usage: 12 Button: 按钮 11 Label: Button 12.
+01/12/2026 16:43:35(165): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 40 Usage: 13 Button: 按钮 12 Label: Button 13.
+01/12/2026 16:43:35(166): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 41 Usage: 14 Button: 按钮 13 Label: Button 14.
+01/12/2026 16:43:35(166): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 42 Usage: 15 Button: 按钮 14 Label: Button 15.
+01/12/2026 16:43:35(166): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 43 Usage: 16 Button: 按钮 15 Label: Button 16.
+01/12/2026 16:43:35(182): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 44 Usage: 17 Button: 按钮 16 Label: Button 17.
+01/12/2026 16:43:35(182): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 45 Usage: 18 Button: 按钮 17 Label: Button 18.
+01/12/2026 16:43:35(183): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 46 Usage: 19 Button: 按钮 18 Label: Button 19.
+01/12/2026 16:43:35(183): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 47 Usage: 20 Button: 按钮 19 Label: Button 20.
+01/12/2026 16:43:35(183): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 48 Usage: 21 Button: 按钮 20 Label: Button 21.
+01/12/2026 16:43:35(183): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 49 Usage: 22 Button: 按钮 21 Label: Button 22.
+01/12/2026 16:43:35(183): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 50 Usage: 23 Button: 按钮 22 Label: Button 23.
+01/12/2026 16:43:35(183): WinwingFcuReport.LogFirmware(): WINWING EFIS-L Firmware: v00.97
+01/12/2026 16:43:35(183): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => TRK Button => RELEASE
+01/12/2026 16:43:35(183): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => AP1 Button => RELEASE
+01/12/2026 16:43:35(183): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => AP2 Button => RELEASE
+01/12/2026 16:43:35(183): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => A/THR Button => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => EXPED Button => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => METRIC Button => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => APPR Button => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => SPD PUSH => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => SPD PULL => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => HDG PUSH => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => HDG PULL => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ALT PUSH => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ALT PULL => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => VS PUSH => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => VS PULL => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ALT 100 => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => FD Button => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => T.O CONFIG Button => RELEASE
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => hPa Left => PRESS
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ND NAV Left => PRESS
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => RANGE 160 Left => PRESS
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => NAV1 ADF Left => PRESS
+01/12/2026 16:43:35(184): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => NAV2 VOR Left => PRESS
+01/12/2026 16:43:35(185): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => FD Left Button => RELEASE
+01/12/2026 16:43:35(185): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => LS Left Button => RELEASE
+01/12/2026 16:43:35(185): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => CSTR Left Button => RELEASE
+01/12/2026 16:43:35(185): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => WPT Left Button => RELEASE
+01/12/2026 16:43:35(185): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => VORD Left Button => RELEASE
+01/12/2026 16:43:35(185): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => NDB Left Button => RELEASE
+01/12/2026 16:43:35(185): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ARPT Left Button => RELEASE
+01/12/2026 16:43:35(185): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => BARO Left PUSH => RELEASE
+01/12/2026 16:43:35(185): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 51 Usage: 24 Button: 按钮 23 Label: Button 24.
+01/12/2026 16:43:35(185): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 52 Usage: 25 Button: 按钮 24 Label: Button 25.
+01/12/2026 16:43:35(185): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 53 Usage: 26 Button: 按钮 25 Label: Button 26.
+01/12/2026 16:43:35(185): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 54 Usage: 27 Button: 按钮 26 Label: Button 27.
+01/12/2026 16:43:35(185): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 55 Usage: 28 Button: 按钮 27 Label: Button 28.
+01/12/2026 16:43:35(186): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 56 Usage: 29 Button: 按钮 28 Label: Button 29.
+01/12/2026 16:43:35(186): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 57 Usage: 30 Button: 按钮 29 Label: Button 30.
+01/12/2026 16:43:35(186): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 58 Usage: 31 Button: 按钮 30 Label: Button 31.
+01/12/2026 16:43:35(186): WinwingFcuReport.LogFirmware(): WINWING FCU Firmware: v01.20
+01/12/2026 16:43:35(186): Joystick.LogInputAdded(): Added MTU Aspect: 0 Offset: 59 Usage: 32 Button: 按钮 31 Label: Button 32.
+01/12/2026 16:43:35(186): JoystickManager.ConnectHidController(): Found 41 HID devices, checking for supported devices
+01/12/2026 16:43:35(186): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ALT 1000 => PRESS
+01/12/2026 16:43:35(186): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => MACH Button => RELEASE
+01/12/2026 16:43:35(186): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => NAV2 ADF Left => RELEASE
+01/12/2026 16:43:35(186): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => NAV2 OFF Left => RELEASE
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => hPa Right => PRESS
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ND NAV Right => PRESS
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => RANGE 40 Right => PRESS
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => NAV1 OFF Right => PRESS
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => NAV2 OFF Right => PRESS
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => FD Right Button => RELEASE
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => LS Right Button => RELEASE
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => CSTR Right Button => RELEASE
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => WPT Right Button => RELEASE
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => RANGE 80 Left => RELEASE
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => NDB Right Button => RELEASE
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ARPT Right Button => RELEASE
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => BARO Right PUSH => RELEASE
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => BARO Right PULL => RELEASE
+01/12/2026 16:43:35(187): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => inHg Right => RELEASE
+01/12/2026 16:43:35(188): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ND LS Right => RELEASE
+01/12/2026 16:43:35(188): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ND VOR Right => RELEASE
+01/12/2026 16:43:35(188): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ND ARC Right => RELEASE
+01/12/2026 16:43:35(188): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ND PLAN Right => RELEASE
+01/12/2026 16:43:35(188): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => RANGE 10 Right => RELEASE
+01/12/2026 16:43:35(188): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => RANGE 20 Right => RELEASE
+01/12/2026 16:43:35(188): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => RANGE 80 Right => RELEASE
+01/12/2026 16:43:35(188): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => RANGE 160 Right => RELEASE
+01/12/2026 16:43:35(188): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => RANGE 320 Right => RELEASE
+01/12/2026 16:43:35(188): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => NAV1 VOR Right => RELEASE
+01/12/2026 16:43:35(188): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => RANGE 320 Left => RELEASE
+01/12/2026 16:43:35(188): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => NAV1 OFF Left => RELEASE
+01/12/2026 16:43:35(188): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => NAV1 VOR Left => RELEASE
+01/12/2026 16:43:35(188): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => LOC Button => RELEASE
+01/12/2026 16:43:35(189): WinwingFcuReport.LogFirmware(): WINWING EFIS-R Firmware: v00.99
+01/12/2026 16:43:35(189): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => BARO Left PULL => RELEASE
+01/12/2026 16:43:35(189): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => inHg Left => RELEASE
+01/12/2026 16:43:35(189): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ND LS Left => RELEASE
+01/12/2026 16:43:35(189): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ND VOR Left => RELEASE
+01/12/2026 16:43:35(189): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ND ARC Left => RELEASE
+01/12/2026 16:43:35(189): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => ND PLAN Left => RELEASE
+01/12/2026 16:43:35(189): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => RANGE 10 Left => RELEASE
+01/12/2026 16:43:35(189): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => RANGE 20 Left => RELEASE
+01/12/2026 16:43:35(189): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => RANGE 40 Left => RELEASE
+01/12/2026 16:43:35(190): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => VORD Right Button => RELEASE
+01/12/2026 16:43:35(190): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => NAV1 ADF Right => RELEASE
+01/12/2026 16:43:35(190): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => NAV2 VOR Right => RELEASE
+01/12/2026 16:43:35(190): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING FCU-32 + EFIS-32L + EFIS-32R => NAV2 ADF Right => RELEASE
+01/12/2026 16:43:35(201): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING AGP => Button 2 => PRESS
+01/12/2026 16:43:35(228): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING AGP => Button 6 => PRESS
+01/12/2026 16:43:35(228): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 11 => PRESS
+01/12/2026 16:43:35(229): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 12 => PRESS
+01/12/2026 16:43:35(229): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 13 => PRESS
+01/12/2026 16:43:35(229): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 14 => PRESS
+01/12/2026 16:43:35(229): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 15 => PRESS
+01/12/2026 16:43:35(229): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 16 => PRESS
+01/12/2026 16:43:35(229): ExecutionManager.mobiFlightCache_OnButtonPressed(): FreeJoy v1.7.1 => Button 1 => PRESS
+01/12/2026 16:43:35(229): ExecutionManager.mobiFlightCache_OnButtonPressed(): FreeJoy v1.7.1 => Button 5 => PRESS
+01/12/2026 16:43:35(229): ExecutionManager.mobiFlightCache_OnButtonPressed(): FreeJoy v1.7.1 => Button 8 => PRESS
+01/12/2026 16:43:35(229): ExecutionManager.mobiFlightCache_OnButtonPressed(): FreeJoy v1.7.1 => Button 9 => PRESS
+01/12/2026 16:43:35(229): ExecutionManager.mobiFlightCache_OnButtonPressed(): FreeJoy v1.7.1 => Button 12 => PRESS
+01/12/2026 16:43:35(229): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING URSA MINOR 32 Throttle Metal L => ENGINE MASTER1 ON => PRESS
+01/12/2026 16:43:35(229): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING URSA MINOR 32 Throttle Metal L => ENGINE MASTER2 ON => PRESS
+01/12/2026 16:43:35(230): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING URSA MINOR 32 Throttle Metal L => ENGINE NORM MODE => PRESS
+01/12/2026 16:43:35(230): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING URSA MINOR 32 Throttle Metal L => TRIM NOSE NEUTRAL => PRESS
+01/12/2026 16:43:35(230): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 9 => PRESS
+01/12/2026 16:43:35(230): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 10 => PRESS
+01/12/2026 16:43:35(230): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING URSA MINOR 32 Throttle Metal L => SPOILERS RET => PRESS
+01/12/2026 16:43:35(230): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING AGP => Button 17 => PRESS
+01/12/2026 16:43:35(230): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING AGP => Button 20 => PRESS
+01/12/2026 16:43:35(230): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING AGP => Button 25 => PRESS
+01/12/2026 16:43:35(231): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 1 => PRESS
+01/12/2026 16:43:35(231): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 2 => PRESS
+01/12/2026 16:43:35(231): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 3 => PRESS
+01/12/2026 16:43:35(231): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 4 => PRESS
+01/12/2026 16:43:35(231): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 5 => PRESS
+01/12/2026 16:43:35(231): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 6 => PRESS
+01/12/2026 16:43:35(231): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 7 => PRESS
+01/12/2026 16:43:35(232): ExecutionManager.mobiFlightCache_OnButtonPressed(): MTU => Button 8 => PRESS
+01/12/2026 16:43:35(232): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING URSA MINOR 32 Throttle Metal L => PARKING BRK ON => PRESS
+01/12/2026 16:43:35(232): ExecutionManager.mobiFlightCache_OnButtonPressed(): WINWING URSA MINOR 32 Throttle Metal L => FLAPS 0 => PRESS
+01/12/2026 16:43:35(268): MobiFlightModule.GetInfo(): Retrieved board: MobiFlight RaspiPico, MobiFlight RaspiPico, 0.0.1/0.0.1, SN-E6647C74036B2128.
+01/12/2026 16:43:35(373): MobiFlightCache.RegisterModule(): Registering module MobiFlight RaspiPico:COM31.
+01/12/2026 16:43:35(374): MobiFlightModule.SetPowerSaveMode(): Setting power save for MobiFlight RaspiPico (COM31) to True
+01/12/2026 16:43:35(376): MobiFlightModule.SetPowerSaveMode(): Setting power save for MobiFlight RaspiPico (COM31) to True
+01/12/2026 16:43:35(376): MobiFlightModule.OnDebugPrint(): MobiFlight RaspiPico.debug: Firmware -> Enabling power saving mode via request  
+01/12/2026 16:43:35(379): MobiFlightModule.OnDebugPrint(): MobiFlight RaspiPico.debug: Firmware -> Enabling power saving mode via request  
+01/12/2026 16:43:35(382): ExecutionManager.TestModeStop(): Stopped test timer.
+01/12/2026 16:43:35(383): MobiFlightModule.SetPowerSaveMode(): Setting power save for MobiFlight RaspiPico (COM31) to True
+01/12/2026 16:43:35(383): ScriptRunner.Stop(): ScriptRunner - Stop().
+01/12/2026 16:43:35(383): MobiFlightModule.SetPowerSaveMode(): Setting power save for MobiFlight RaspiPico (COM31) to True
+01/12/2026 16:43:35(384): MobiFlightModule.OnDebugPrint(): MobiFlight RaspiPico.debug: Firmware -> Enabling power saving mode via request  
+01/12/2026 16:43:35(384): MobiFlightModule.OnDebugPrint(): MobiFlight RaspiPico.debug: Firmware -> Enabling power saving mode via request  
+01/12/2026 16:43:35(630): SimConnectCache.ClearSimVars(): SimVars Cleared.
+01/12/2026 16:43:38(678): <CheckIfLookUpFinished>d__32.MoveNext(): End looking up connected modules. 1 found.
+01/12/2026 16:43:38(699): MobiFlightModule.SetPowerSaveMode(): Setting power save for MobiFlight RaspiPico (COM31) to True
+01/12/2026 16:43:38(699): ScriptRunner.Stop(): ScriptRunner - Stop().
+01/12/2026 16:43:38(700): MobiFlightModule.OnDebugPrint(): MobiFlight RaspiPico.debug: Firmware -> Enabling power saving mode via request  
+01/12/2026 16:43:38(700): MobiFlightModule.SetPowerSaveMode(): Setting power save for MobiFlight RaspiPico (COM31) to True
+01/12/2026 16:43:38(700): SimConnectCache.ClearSimVars(): SimVars Cleared.
+01/12/2026 16:43:38(702): MobiFlightModule.OnDebugPrint(): MobiFlight RaspiPico.debug: Firmware -> Enabling power saving mode via request  
+01/12/2026 16:43:44(557): MobiFlightModule.SetPowerSaveMode(): Setting power save for MobiFlight RaspiPico (COM31) to True
+01/12/2026 16:43:44(557): ScriptRunner.Stop(): ScriptRunner - Stop().
+01/12/2026 16:43:44(557): MobiFlightModule.OnDebugPrint(): MobiFlight RaspiPico.debug: Firmware -> Enabling power saving mode via request  
+01/12/2026 16:43:44(557): MobiFlightModule.SetPowerSaveMode(): Setting power save for MobiFlight RaspiPico (COM31) to True
+01/12/2026 16:43:44(558): SimConnectCache.ClearSimVars(): SimVars Cleared.
+01/12/2026 16:43:44(559): MobiFlightModule.OnDebugPrint(): MobiFlight RaspiPico.debug: Firmware -> Enabling power saving mode via request  
+01/12/2026 16:43:44(561): MobiFlightModule.SetPowerSaveMode(): Setting power save for MobiFlight RaspiPico (COM31) to True
+01/12/2026 16:43:44(561): MobiFlightModule.SetPowerSaveMode(): Setting power save for MobiFlight RaspiPico (COM31) to True
+01/12/2026 16:43:44(563): ExecutionManager.TestModeStop(): Stopped test timer.
+01/12/2026 16:43:44(563): MobiFlightModule.OnDebugPrint(): MobiFlight RaspiPico.debug: Firmware -> Enabling power saving mode via request  
+01/12/2026 16:43:44(563): MobiFlightModule.OnDebugPrint(): MobiFlight RaspiPico.debug: Firmware -> Enabling power saving mode via request  
+01/12/2026 16:43:45(521): ExecutionManager.TryConnectToProSim(): Trying auto connect to sim via ProSim (attempt 1/5)
+01/12/2026 16:43:45(930): ExecutionManager.AutoConnectStart(): Started auto connect timer.
+01/12/2026 16:43:55(509): ExecutionManager.TryConnectToProSim(): Trying auto connect to sim via ProSim (attempt 2/5)
+01/12/2026 16:44:04(602): <uploadToolStripButton_Click>d__61.MoveNext(): Uploading config: 15.1.0.1.0.0.2.0.1.3.left thor:6.14.Servo:3.12.backgrLIGHT:12.18.17.16.2.BTN:15.3.2.3.2.0.2.0.1.3.right thor:15.5.4.5.4.0.2.0.0.3.spd:10.26.19.15.1.enable:15.7.6.7.6.0.2.0.0.3.Rtrim:15.11.10.11.10.0.2.0.0.3.wheel:15.9.8.9.8.0.2.0.0.3.Ltrim:
+01/12/2026 16:44:04(604): MobiFlightModule.SaveName(): Save name: 19 > 738-mtu.
+01/12/2026 16:44:04(605): MobiFlightModule.SaveConfig(): Reseting config.
+01/12/2026 16:44:04(608): MobiFlightModule.SaveConfig(): Uploading config part 15.1.0.1.0.0.2.0.1.3.left thor:6.14.Servo:3.12.backgrLIGHT:12.18.17.16.2.BTN:
+01/12/2026 16:44:04(608): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared outputs  
+01/12/2026 16:44:04(608): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared servos  
+01/12/2026 16:44:04(608): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared encoders  
+01/12/2026 16:44:04(609): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared steppers  
+01/12/2026 16:44:04(609): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared buttons  
+01/12/2026 16:44:04(609): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared lcdDisplays  
+01/12/2026 16:44:04(609): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared segments  
+01/12/2026 16:44:04(610): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared analog devices  
+01/12/2026 16:44:04(610): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared Output Shifter  
+01/12/2026 16:44:04(610): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared input shifter  
+01/12/2026 16:44:04(610): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared dig. input Muxes  
+01/12/2026 16:44:04(626): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config start  
+01/12/2026 16:44:04(626): MobiFlightModule.SaveConfig(): Uploading config part 15.3.2.3.2.0.2.0.1.3.right thor:15.5.4.5.4.0.2.0.0.3.spd:10.26.19.15.1.enable:
+01/12/2026 16:44:04(627): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config end  
+01/12/2026 16:44:04(629): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config start  
+01/12/2026 16:44:04(629): MobiFlightModule.SaveConfig(): Uploading config part 15.7.6.7.6.0.2.0.0.3.Rtrim:15.11.10.11.10.0.2.0.0.3.wheel:
+01/12/2026 16:44:04(629): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config end  
+01/12/2026 16:44:04(631): MobiFlightModule.SaveConfig(): Uploading config part 15.9.8.9.8.0.2.0.0.3.Ltrim:
+01/12/2026 16:44:04(632): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config start  
+01/12/2026 16:44:04(632): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config end  
+01/12/2026 16:44:04(634): MobiFlightModule.SaveConfig(): Saving config.
+01/12/2026 16:44:04(634): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config start  
+01/12/2026 16:44:04(634): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config end  
+01/12/2026 16:44:04(672): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 0 
+01/12/2026 16:44:04(672): MobiFlightModule.SaveConfig(): Config activated.
+01/12/2026 16:44:04(673): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 146 
+01/12/2026 16:44:04(673): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 210 
+01/12/2026 16:44:04(673): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 2 
+01/12/2026 16:44:04(673): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 0 
+01/12/2026 16:44:04(673): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 2 
+01/12/2026 16:44:04(673): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 144 
+01/12/2026 16:44:04(673): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 0 
+01/12/2026 16:44:04(673): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 64 
+01/12/2026 16:44:04(674): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added stepper  
+01/12/2026 16:44:04(674): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added output  
+01/12/2026 16:44:04(674): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 0 
+01/12/2026 16:44:04(674): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 0 
+01/12/2026 16:44:04(674): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added stepper  
+01/12/2026 16:44:04(674): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 80 
+01/12/2026 16:44:04(674): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added stepper  
+01/12/2026 16:44:04(674): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 1 
+01/12/2026 16:44:04(674): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added Output Shifter  
+01/12/2026 16:44:04(675): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 561 
+01/12/2026 16:44:04(675): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added stepper  
+01/12/2026 16:44:04(675): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 641 
+01/12/2026 16:44:04(675): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 80 
+01/12/2026 16:44:04(675): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 721 
+01/12/2026 16:44:04(675): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 318 
+01/12/2026 16:44:04(675): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 2 
+01/12/2026 16:44:04(675): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added servos  
+01/12/2026 16:44:04(675): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> DIGITAL LOW  
+01/12/2026 16:44:04(676): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 210 
+01/12/2026 16:44:04(676): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 2 
+01/12/2026 16:44:04(676): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 320 
+01/12/2026 16:44:04(676): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added input shifter  
+01/12/2026 16:44:04(676): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 80 
+01/12/2026 16:44:04(676): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 400 
+01/12/2026 16:44:04(676): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 210 
+01/12/2026 16:44:04(676): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 0 
+01/12/2026 16:44:04(677): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 480 
+01/12/2026 16:44:04(677): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 210 
+01/12/2026 16:44:04(677): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 12 
+01/12/2026 16:44:04(677): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 481 
+01/12/2026 16:44:04(677): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 16 
+01/12/2026 16:44:04(677): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 80 
+01/12/2026 16:44:04(677): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 222 
+01/12/2026 16:44:04(677): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 238 
+01/12/2026 16:44:04(678): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 80 
+01/12/2026 16:44:04(678): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 0 
+01/12/2026 16:44:04(678): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added stepper  
+01/12/2026 16:44:04(678): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 238 
+01/12/2026 16:44:04(678): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added stepper  
+01/12/2026 16:44:04(678): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 80 
+01/12/2026 16:44:05(509): ExecutionManager.TryConnectToProSim(): Trying auto connect to sim via ProSim (attempt 3/5)
+01/12/2026 16:44:15(505): ExecutionManager.TryConnectToProSim(): Trying auto connect to sim via ProSim (attempt 4/5)
+01/12/2026 16:44:25(505): ExecutionManager.TryConnectToProSim(): Trying auto connect to sim via ProSim (attempt 5/5)
+01/12/2026 16:44:26(152): ExecutionManager.ResetProSimConnectionState(): ProSim connection retry state reset.
+01/12/2026 16:44:29(937): JoystickManager.Js_OnDisconnected(): Joystick disconnected: MTU.
+01/12/2026 16:44:30(942): DeviceMonitor.EventWatcher_EventArrived(): DeviceMonitor EventWatcher_EventArrived: \\.\root\CIMV2:__AggregateEvent.
+01/12/2026 16:44:30(943): DeviceMonitor.EventWatcher_EventArrived(): DeviceMonitor EventWatcher_EventArrived: \\.\root\CIMV2:__AggregateEvent.
+01/12/2026 16:44:31(103): MobiFlightCache.SerialPortMonitor_PortUnavailable(): Port disappeared: COM31
+01/12/2026 16:44:31(105): MobiFlightModule.Disconnect(): Disconnected 738-mtu:COM31.
+01/12/2026 16:44:31(106): ScriptRunner.Stop(): ScriptRunner - Stop().
+01/12/2026 16:44:31(106): SimConnectCache.ClearSimVars(): SimVars Cleared.
+01/12/2026 16:44:33(696): DeviceMonitor.EventWatcher_EventArrived(): DeviceMonitor EventWatcher_EventArrived: \\.\root\CIMV2:__AggregateEvent.
+01/12/2026 16:44:33(696): DeviceMonitor.EventWatcher_EventArrived(): DeviceMonitor EventWatcher_EventArrived: \\.\root\CIMV2:__AggregateEvent.
+01/12/2026 16:44:33(859): <SerialPortMonitor_PortAvailable>d__31.MoveNext(): Port detected: COM30 Raspberry Pico
+01/12/2026 16:44:33(859): MobiFlightModule.Connect(): Connecting to COM30 - Baud rate: 115200, DtrEnable: True
+01/12/2026 16:44:33(864): MobiFlightModule.Connect(): MobiflightModule.connect: Connected to Raspberry Pico at COM30 of type MobiFlight RaspiPico (DTR=>True).
+01/12/2026 16:44:35(129): MobiFlightModule.GetInfo(): Retrieved board: MobiFlight RaspiPico, MobiFlight RaspiPico, 0.0.1/0.0.1, SN-E6647C7403399427.
+01/12/2026 16:44:35(131): MobiFlightCache.RegisterModule(): Registering module MobiFlight RaspiPico:COM30.
+01/12/2026 16:44:35(131): MobiFlightModule.SetPowerSaveMode(): Setting power save for MobiFlight RaspiPico (COM30) to True
+01/12/2026 16:44:35(131): MobiFlightModule.SetPowerSaveMode(): Setting power save for MobiFlight RaspiPico (COM30) to True
+01/12/2026 16:44:35(133): ExecutionManager.TestModeStop(): Stopped test timer.
+01/12/2026 16:44:35(133): MobiFlightModule.SetPowerSaveMode(): Setting power save for MobiFlight RaspiPico (COM30) to True
+01/12/2026 16:44:35(133): SimConnectCache.ClearSimVars(): SimVars Cleared.
+01/12/2026 16:44:35(133): MobiFlightModule.SetPowerSaveMode(): Setting power save for MobiFlight RaspiPico (COM30) to True
+01/12/2026 16:44:35(134): MobiFlightModule.OnDebugPrint(): MobiFlight RaspiPico.debug: Firmware -> Enabling power saving mode via request  
+01/12/2026 16:44:35(134): ScriptRunner.Stop(): ScriptRunner - Stop().
+01/12/2026 16:44:35(134): MobiFlightModule.OnDebugPrint(): MobiFlight RaspiPico.debug: Firmware -> Enabling power saving mode via request  
+01/12/2026 16:44:35(135): MobiFlightModule.OnDebugPrint(): MobiFlight RaspiPico.debug: Firmware -> Enabling power saving mode via request  
+01/12/2026 16:44:35(136): MobiFlightModule.OnDebugPrint(): MobiFlight RaspiPico.debug: Firmware -> Enabling power saving mode via request  
+01/12/2026 16:44:35(509): ExecutionManager.TryConnectToProSim(): Trying auto connect to sim via ProSim (attempt 1/5)
+01/12/2026 16:44:45(508): ExecutionManager.TryConnectToProSim(): Trying auto connect to sim via ProSim (attempt 2/5)
+01/12/2026 16:44:48(166): <uploadToolStripButton_Click>d__61.MoveNext(): Uploading config: 15.1.0.1.0.0.2.0.1.3.left thor:6.14.Servo:3.12.backgrLIGHT:12.18.17.16.2.BTN:15.3.2.3.2.0.2.0.1.3.right thor:15.5.4.5.4.0.2.0.0.3.spd:10.26.19.15.1.enable:15.7.6.7.6.0.2.0.0.3.Rtrim:15.11.10.11.10.0.2.0.0.3.wheel:15.9.8.9.8.0.2.0.0.3.Ltrim:
+01/12/2026 16:44:48(166): MobiFlightModule.SaveName(): Save name: 19 > 738-mtu.
+01/12/2026 16:44:48(168): MobiFlightModule.SaveConfig(): Reseting config.
+01/12/2026 16:44:48(171): MobiFlightModule.SaveConfig(): Uploading config part 15.1.0.1.0.0.2.0.1.3.left thor:6.14.Servo:3.12.backgrLIGHT:12.18.17.16.2.BTN:
+01/12/2026 16:44:48(171): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared input shifter  
+01/12/2026 16:44:48(171): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared encoders  
+01/12/2026 16:44:48(171): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared outputs  
+01/12/2026 16:44:48(172): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared segments  
+01/12/2026 16:44:48(172): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared servos  
+01/12/2026 16:44:48(172): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared steppers  
+01/12/2026 16:44:48(172): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared lcdDisplays  
+01/12/2026 16:44:48(172): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared analog devices  
+01/12/2026 16:44:48(172): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared buttons  
+01/12/2026 16:44:48(172): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared dig. input Muxes  
+01/12/2026 16:44:48(173): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Cleared Output Shifter  
+01/12/2026 16:44:48(187): MobiFlightModule.SaveConfig(): Uploading config part 15.3.2.3.2.0.2.0.1.3.right thor:15.5.4.5.4.0.2.0.0.3.spd:10.26.19.15.1.enable:
+01/12/2026 16:44:48(187): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config end  
+01/12/2026 16:44:48(188): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config start  
+01/12/2026 16:44:48(190): MobiFlightModule.SaveConfig(): Uploading config part 15.7.6.7.6.0.2.0.0.3.Rtrim:15.11.10.11.10.0.2.0.0.3.wheel:
+01/12/2026 16:44:48(190): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config start  
+01/12/2026 16:44:48(190): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config end  
+01/12/2026 16:44:48(192): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config start  
+01/12/2026 16:44:48(192): MobiFlightModule.SaveConfig(): Uploading config part 15.9.8.9.8.0.2.0.0.3.Ltrim:
+01/12/2026 16:44:48(192): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config end  
+01/12/2026 16:44:48(195): MobiFlightModule.SaveConfig(): Saving config.
+01/12/2026 16:44:48(195): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config start  
+01/12/2026 16:44:48(195): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Setting config end  
+01/12/2026 16:44:48(238): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 0 
+01/12/2026 16:44:48(239): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 2 
+01/12/2026 16:44:48(239): MobiFlightModule.SaveConfig(): Config activated.
+01/12/2026 16:44:48(239): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 210 
+01/12/2026 16:44:48(239): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 0 
+01/12/2026 16:44:48(239): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 0 
+01/12/2026 16:44:48(239): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 2 
+01/12/2026 16:44:48(239): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 238 
+01/12/2026 16:44:48(240): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 0 
+01/12/2026 16:44:48(240): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 64 
+01/12/2026 16:44:48(240): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 0 
+01/12/2026 16:44:48(240): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 0 
+01/12/2026 16:44:48(240): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 2 
+01/12/2026 16:44:48(240): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 210 
+01/12/2026 16:44:48(240): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added output  
+01/12/2026 16:44:48(240): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 210 
+01/12/2026 16:44:48(240): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 0 
+01/12/2026 16:44:48(240): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 210 
+01/12/2026 16:44:48(241): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added stepper  
+01/12/2026 16:44:48(241): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 480 
+01/12/2026 16:44:48(241): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 1 
+01/12/2026 16:44:48(241): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 144 
+01/12/2026 16:44:48(241): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 561 
+01/12/2026 16:44:48(241): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 641 
+01/12/2026 16:44:48(241): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 80 
+01/12/2026 16:44:48(241): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added stepper  
+01/12/2026 16:44:48(242): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added stepper  
+01/12/2026 16:44:48(242): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added servos  
+01/12/2026 16:44:48(242): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> DIGITAL LOW  
+01/12/2026 16:44:48(242): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 2 
+01/12/2026 16:44:48(242): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 320 
+01/12/2026 16:44:48(242): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 80 
+01/12/2026 16:44:48(242): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added input shifter  
+01/12/2026 16:44:48(242): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 400 
+01/12/2026 16:44:48(243): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 12 
+01/12/2026 16:44:48(243): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 80 
+01/12/2026 16:44:48(243): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 222 
+01/12/2026 16:44:48(243): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added stepper  
+01/12/2026 16:44:48(243): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 16 
+01/12/2026 16:44:48(243): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 481 
+01/12/2026 16:44:48(243): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 80 
+01/12/2026 16:44:48(244): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added Output Shifter  
+01/12/2026 16:44:48(244): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 146 
+01/12/2026 16:44:48(244): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added stepper  
+01/12/2026 16:44:48(244): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 80 
+01/12/2026 16:44:48(244): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 238 
+01/12/2026 16:44:48(244): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Bytes added 80 
+01/12/2026 16:44:48(244): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 721 
+01/12/2026 16:44:48(244): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> BufferUsage 318 
+01/12/2026 16:44:48(244): MobiFlightModule.OnDebugPrint(): 738-mtu.debug: Firmware -> Added stepper  
+01/12/2026 16:44:53(68): ExecutionManager.ResetProSimConnectionState(): ProSim connection retry state reset.
+01/12/2026 16:44:55(511): ExecutionManager.TryConnectToProSim(): Trying auto connect to sim via ProSim (attempt 1/5)
+01/12/2026 16:44:55(712): DeviceMonitor.EventWatcher_EventArrived(): DeviceMonitor EventWatcher_EventArrived: \\.\root\CIMV2:__AggregateEvent.
+01/12/2026 16:44:55(712): DeviceMonitor.EventWatcher_EventArrived(): DeviceMonitor EventWatcher_EventArrived: \\.\root\CIMV2:__AggregateEvent.
+01/12/2026 16:44:55(875): MobiFlightCache.SerialPortMonitor_PortUnavailable(): Port disappeared: COM30
+01/12/2026 16:44:55(877): MobiFlightModule.Disconnect(): Disconnected 738-mtu:COM30.
+01/12/2026 16:44:55(878): ScriptRunner.Stop(): ScriptRunner - Stop().
+01/12/2026 16:44:55(879): SimConnectCache.ClearSimVars(): SimVars Cleared.
+01/12/2026 16:45:05(508): ExecutionManager.TryConnectToProSim(): Trying auto connect to sim via ProSim (attempt 2/5)
+01/12/2026 16:45:15(505): ExecutionManager.TryConnectToProSim(): Trying auto connect to sim via ProSim (attempt 3/5)
+01/12/2026 16:45:25(509): ExecutionManager.TryConnectToProSim(): Trying auto connect to sim via ProSim (attempt 4/5)
+01/12/2026 16:45:35(504): ExecutionManager.TryConnectToProSim(): Trying auto connect to sim via ProSim (attempt 5/5)
+01/12/2026 16:45:45(510): ExecutionManager.TryConnectToProSim(): ProSim connection failed after 5 attempts. Disabling auto-connect for this session.
+01/12/2026 16:59:14(87): DeviceMonitor.EventWatcher_EventArrived(): DeviceMonitor EventWatcher_EventArrived: \\.\root\CIMV2:__AggregateEvent.
+01/12/2026 16:59:14(87): DeviceMonitor.EventWatcher_EventArrived(): DeviceMonitor EventWatcher_EventArrived: \\.\root\CIMV2:__AggregateEvent.
+01/12/2026 16:59:16(106): DeviceMonitor.EventWatcher_EventArrived(): DeviceMonitor EventWatcher_EventArrived: \\.\root\CIMV2:__AggregateEvent.
+01/12/2026 16:59:16(106): DeviceMonitor.EventWatcher_EventArrived(): DeviceMonitor EventWatcher_EventArrived: \\.\root\CIMV2:__AggregateEvent.
+01/12/2026 17:02:38(576): ScriptRunner.Stop(): ScriptRunner - Stop().
+01/12/2026 17:02:38(576): SimConnectCache.ClearSimVars(): SimVars Cleared.
+01/12/2026 17:02:38(582): ScriptRunner.Stop(): ScriptRunner - Stop().
+01/12/2026 17:02:38(583): MobiFlightCache.Shutdown(): Disconnecting all modules.
+01/12/2026 17:02:38(611): SimConnectCache.ClearSimVars(): SimVars Cleared.
